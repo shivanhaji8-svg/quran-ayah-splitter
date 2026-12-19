@@ -31,3 +31,5 @@ rename_log.txt
 .idea/
 Thumbs.db
 .env
+_audio_opus/
+*.opus
