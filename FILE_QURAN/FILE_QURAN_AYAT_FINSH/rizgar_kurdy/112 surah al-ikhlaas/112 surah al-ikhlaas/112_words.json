@@ -1,0 +1,277 @@
+{
+ "person": "rizgar_kurdy",
+ "surah": 112,
+ "name": "الإخلاص",
+ "source": "112 surah al-ikhlaas.mp3",
+ "folder": "112 surah al-ikhlaas",
+ "text_source": "quran-full.json",
+ "note": "start/end = چرکە لە دەستپێکی فایلی ئایەتەوە؛ abs_start/abs_end = چرکە لە دەستپێکی فایلی سورەتی تەواوەوە",
+ "verses": [
+  {
+   "verse": 0,
+   "file": "112_000.mp3",
+   "text": "أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيۡطَٰنِ ٱلرَّجِيمِ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+   "start": 0.08,
+   "end": 12.56,
+   "duration": 12.48,
+   "words": [
+    {
+     "i": 1,
+     "word": "أَعُوذُ",
+     "start": 0.12,
+     "end": 1.06,
+     "abs_start": 0.2,
+     "abs_end": 1.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "بِٱللَّهِ",
+     "start": 1.06,
+     "end": 2.18,
+     "abs_start": 1.14,
+     "abs_end": 2.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِنَ",
+     "start": 2.18,
+     "end": 2.62,
+     "abs_start": 2.26,
+     "abs_end": 2.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱلشَّيۡطَٰنِ",
+     "start": 2.62,
+     "end": 3.96,
+     "abs_start": 2.7,
+     "abs_end": 4.04,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلرَّجِيمِ",
+     "start": 3.96,
+     "end": 5.78,
+     "abs_start": 4.04,
+     "abs_end": 5.86,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "بِسۡمِ",
+     "start": 6.48,
+     "end": 7.04,
+     "abs_start": 6.56,
+     "abs_end": 7.12,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱللَّهِ",
+     "start": 7.04,
+     "end": 7.92,
+     "abs_start": 7.12,
+     "abs_end": 8.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلرَّحۡمَٰنِ",
+     "start": 7.92,
+     "end": 9.4,
+     "abs_start": 8.0,
+     "abs_end": 9.48,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "ٱلرَّحِيمِ",
+     "start": 9.4,
+     "end": 12.08,
+     "abs_start": 9.48,
+     "abs_end": 12.16,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 1,
+   "file": "112_001.mp3",
+   "text": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+   "start": 12.56,
+   "end": 15.57,
+   "duration": 3.01,
+   "words": [
+    {
+     "i": 1,
+     "word": "قُلۡ",
+     "start": 0.42,
+     "end": 0.82,
+     "abs_start": 12.98,
+     "abs_end": 13.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "هُوَ",
+     "start": 0.82,
+     "end": 1.18,
+     "abs_start": 13.38,
+     "abs_end": 13.74,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱللَّهُ",
+     "start": 1.18,
+     "end": 2.02,
+     "abs_start": 13.74,
+     "abs_end": 14.58,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "أَحَدٌ",
+     "start": 2.02,
+     "end": 2.88,
+     "abs_start": 14.58,
+     "abs_end": 15.44,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 2,
+   "file": "112_002.mp3",
+   "text": "ٱللَّهُ ٱلصَّمَدُ",
+   "start": 15.57,
+   "end": 17.99,
+   "duration": 2.42,
+   "words": [
+    {
+     "i": 1,
+     "word": "ٱللَّهُ",
+     "start": 0.43,
+     "end": 1.33,
+     "abs_start": 16.0,
+     "abs_end": 16.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلصَّمَدُ",
+     "start": 1.33,
+     "end": 2.2,
+     "abs_start": 16.9,
+     "abs_end": 17.77,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 3,
+   "file": "112_003.mp3",
+   "text": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+   "start": 17.99,
+   "end": 21.08,
+   "duration": 3.09,
+   "words": [
+    {
+     "i": 1,
+     "word": "لَمۡ",
+     "start": 0.25,
+     "end": 0.65,
+     "abs_start": 18.24,
+     "abs_end": 18.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "يَلِدۡ",
+     "start": 0.65,
+     "end": 1.31,
+     "abs_start": 18.64,
+     "abs_end": 19.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "وَلَمۡ",
+     "start": 1.31,
+     "end": 1.99,
+     "abs_start": 19.3,
+     "abs_end": 19.98,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "يُولَدۡ",
+     "start": 1.99,
+     "end": 2.82,
+     "abs_start": 19.98,
+     "abs_end": 20.81,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 4,
+   "file": "112_004.mp3",
+   "text": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+   "start": 21.08,
+   "end": 25.285,
+   "duration": 4.205,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَلَمۡ",
+     "start": 0.3,
+     "end": 0.94,
+     "abs_start": 21.38,
+     "abs_end": 22.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "يَكُن",
+     "start": 0.94,
+     "end": 1.52,
+     "abs_start": 22.02,
+     "abs_end": 22.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "لَّهُۥ",
+     "start": 1.52,
+     "end": 2.22,
+     "abs_start": 22.6,
+     "abs_end": 23.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "كُفُوًا",
+     "start": 2.22,
+     "end": 3.14,
+     "abs_start": 23.3,
+     "abs_end": 24.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "أَحَدُۢ",
+     "start": 3.14,
+     "end": 3.91,
+     "abs_start": 24.22,
+     "abs_end": 24.99,
+     "timing": "ctc"
+    }
+   ]
+  }
+ ]
+}

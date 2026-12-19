@@ -1,0 +1,4864 @@
+{
+ "person": "rizgar_kurdy",
+ "surah": 45,
+ "name": "الجاثية",
+ "source": "045 surah al-jaathiya.mp3",
+ "folder": "045 surah al-jaathiya",
+ "text_source": "quran-full.json",
+ "note": "start/end = چرکە لە دەستپێکی فایلی ئایەتەوە؛ abs_start/abs_end = چرکە لە دەستپێکی فایلی سورەتی تەواوەوە",
+ "verses": [
+  {
+   "verse": 0,
+   "file": "045_000.mp3",
+   "text": "أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيۡطَٰنِ ٱلرَّجِيمِ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+   "start": 0.16,
+   "end": 12.995,
+   "duration": 12.835,
+   "words": [
+    {
+     "i": 1,
+     "word": "أَعُوذُ",
+     "start": 0.12,
+     "end": 1.1,
+     "abs_start": 0.28,
+     "abs_end": 1.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "بِٱللَّهِ",
+     "start": 1.1,
+     "end": 2.28,
+     "abs_start": 1.26,
+     "abs_end": 2.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِنَ",
+     "start": 2.28,
+     "end": 2.72,
+     "abs_start": 2.44,
+     "abs_end": 2.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱلشَّيۡطَٰنِ",
+     "start": 2.72,
+     "end": 4.12,
+     "abs_start": 2.88,
+     "abs_end": 4.28,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلرَّجِيمِ",
+     "start": 4.12,
+     "end": 6.3,
+     "abs_start": 4.28,
+     "abs_end": 6.46,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "بِسۡمِ",
+     "start": 7.1,
+     "end": 7.66,
+     "abs_start": 7.26,
+     "abs_end": 7.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱللَّهِ",
+     "start": 7.66,
+     "end": 8.58,
+     "abs_start": 7.82,
+     "abs_end": 8.74,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلرَّحۡمَٰنِ",
+     "start": 8.58,
+     "end": 10.02,
+     "abs_start": 8.74,
+     "abs_end": 10.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "ٱلرَّحِيمِ",
+     "start": 10.02,
+     "end": 12.43,
+     "abs_start": 10.18,
+     "abs_end": 12.59,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 1,
+   "file": "045_001.mp3",
+   "text": "حمٓ",
+   "start": 12.995,
+   "end": 17.54,
+   "duration": 4.545,
+   "words": [
+    {
+     "i": 1,
+     "word": "حمٓ",
+     "start": 0.425,
+     "end": 4.045,
+     "abs_start": 13.42,
+     "abs_end": 17.04,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 2,
+   "file": "045_002.mp3",
+   "text": "تَنزِيلُ ٱلۡكِتَٰبِ مِنَ ٱللَّهِ ٱلۡعَزِيزِ ٱلۡحَكِيمِ",
+   "start": 17.54,
+   "end": 25.71,
+   "duration": 8.17,
+   "words": [
+    {
+     "i": 1,
+     "word": "تَنزِيلُ",
+     "start": 0.12,
+     "end": 1.68,
+     "abs_start": 17.66,
+     "abs_end": 19.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلۡكِتَٰبِ",
+     "start": 1.68,
+     "end": 2.9,
+     "abs_start": 19.22,
+     "abs_end": 20.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِنَ",
+     "start": 2.9,
+     "end": 3.42,
+     "abs_start": 20.44,
+     "abs_end": 20.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱللَّهِ",
+     "start": 3.42,
+     "end": 4.26,
+     "abs_start": 20.96,
+     "abs_end": 21.8,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلۡعَزِيزِ",
+     "start": 4.26,
+     "end": 5.38,
+     "abs_start": 21.8,
+     "abs_end": 22.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ٱلۡحَكِيمِ",
+     "start": 5.38,
+     "end": 7.86,
+     "abs_start": 22.92,
+     "abs_end": 25.4,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 3,
+   "file": "045_003.mp3",
+   "text": "إِنَّ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ لَأٓيَٰتٖ لِّلۡمُؤۡمِنِينَ",
+   "start": 25.71,
+   "end": 34.65,
+   "duration": 8.94,
+   "words": [
+    {
+     "i": 1,
+     "word": "إِنَّ",
+     "start": 0.23,
+     "end": 1.29,
+     "abs_start": 25.94,
+     "abs_end": 27.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "فِي",
+     "start": 1.29,
+     "end": 1.51,
+     "abs_start": 27.0,
+     "abs_end": 27.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "start": 1.51,
+     "end": 3.21,
+     "abs_start": 27.22,
+     "abs_end": 28.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "وَٱلۡأَرۡضِ",
+     "start": 3.21,
+     "end": 4.35,
+     "abs_start": 28.92,
+     "abs_end": 30.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "لَأٓيَٰتٖ",
+     "start": 4.35,
+     "end": 5.95,
+     "abs_start": 30.06,
+     "abs_end": 31.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "لِّلۡمُؤۡمِنِينَ",
+     "start": 5.95,
+     "end": 8.7,
+     "abs_start": 31.66,
+     "abs_end": 34.41,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 4,
+   "file": "045_004.mp3",
+   "text": "وَفِي خَلۡقِكُمۡ وَمَا يَبُثُّ مِن دَآبَّةٍ ءَايَٰتٞ لِّقَوۡمٖ يُوقِنُونَ",
+   "start": 34.65,
+   "end": 49.925,
+   "duration": 15.275,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَفِي",
+     "start": 0.37,
+     "end": 1.05,
+     "abs_start": 35.02,
+     "abs_end": 35.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "خَلۡقِكُمۡ",
+     "start": 1.05,
+     "end": 2.19,
+     "abs_start": 35.7,
+     "abs_end": 36.84,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "وَمَا",
+     "start": 2.19,
+     "end": 2.87,
+     "abs_start": 36.84,
+     "abs_end": 37.52,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "يَبُثُّ",
+     "start": 2.87,
+     "end": 3.81,
+     "abs_start": 37.52,
+     "abs_end": 38.46,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "مِن",
+     "start": 3.81,
+     "end": 4.73,
+     "abs_start": 38.46,
+     "abs_end": 39.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "دَآبَّةٍ",
+     "start": 4.73,
+     "end": 10.05,
+     "abs_start": 39.38,
+     "abs_end": 44.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ءَايَٰتٞ",
+     "start": 10.05,
+     "end": 11.21,
+     "abs_start": 44.7,
+     "abs_end": 45.86,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "لِّقَوۡمٖ",
+     "start": 11.21,
+     "end": 12.91,
+     "abs_start": 45.86,
+     "abs_end": 47.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "يُوقِنُونَ",
+     "start": 12.91,
+     "end": 15.275,
+     "abs_start": 47.56,
+     "abs_end": 49.925,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 5,
+   "file": "045_005.mp3",
+   "text": "وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ وَمَآ أَنزَلَ ٱللَّهُ مِنَ ٱلسَّمَآءِ مِن رِّزۡقٖ فَأَحۡيَا بِهِ ٱلۡأَرۡضَ بَعۡدَ مَوۡتِهَا وَتَصۡرِيفِ ٱلرِّيَٰحِ ءَايَٰتٞ لِّقَوۡمٖ يَعۡقِلُونَ",
+   "start": 49.925,
+   "end": 80.5,
+   "duration": 30.575,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَٱخۡتِلَٰفِ",
+     "start": 0.315,
+     "end": 1.595,
+     "abs_start": 50.24,
+     "abs_end": 51.52,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلَّيۡلِ",
+     "start": 1.595,
+     "end": 2.555,
+     "abs_start": 51.52,
+     "abs_end": 52.48,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "وَٱلنَّهَارِ",
+     "start": 2.555,
+     "end": 5.895,
+     "abs_start": 52.48,
+     "abs_end": 55.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "وَمَآ",
+     "start": 6.435,
+     "end": 7.675,
+     "abs_start": 56.36,
+     "abs_end": 57.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "أَنزَلَ",
+     "start": 7.675,
+     "end": 8.595,
+     "abs_start": 57.6,
+     "abs_end": 58.52,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ٱللَّهُ",
+     "start": 8.595,
+     "end": 9.555,
+     "abs_start": 58.52,
+     "abs_end": 59.48,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "مِنَ",
+     "start": 9.555,
+     "end": 9.955,
+     "abs_start": 59.48,
+     "abs_end": 59.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلسَّمَآءِ",
+     "start": 9.955,
+     "end": 11.795,
+     "abs_start": 59.88,
+     "abs_end": 61.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "مِن",
+     "start": 11.795,
+     "end": 12.195,
+     "abs_start": 61.72,
+     "abs_end": 62.12,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "رِّزۡقٖ",
+     "start": 12.195,
+     "end": 13.515,
+     "abs_start": 62.12,
+     "abs_end": 63.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "فَأَحۡيَا",
+     "start": 13.515,
+     "end": 14.675,
+     "abs_start": 63.44,
+     "abs_end": 64.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "بِهِ",
+     "start": 14.675,
+     "end": 15.095,
+     "abs_start": 64.6,
+     "abs_end": 65.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "ٱلۡأَرۡضَ",
+     "start": 15.095,
+     "end": 20.415,
+     "abs_start": 65.02,
+     "abs_end": 70.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "بَعۡدَ",
+     "start": 20.415,
+     "end": 21.095,
+     "abs_start": 70.34,
+     "abs_end": 71.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "مَوۡتِهَا",
+     "start": 21.095,
+     "end": 22.255,
+     "abs_start": 71.02,
+     "abs_end": 72.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "وَتَصۡرِيفِ",
+     "start": 22.255,
+     "end": 23.495,
+     "abs_start": 72.18,
+     "abs_end": 73.42,
+     "timing": "ctc"
+    },
+    {
+     "i": 17,
+     "word": "ٱلرِّيَٰحِ",
+     "start": 23.495,
+     "end": 24.935,
+     "abs_start": 73.42,
+     "abs_end": 74.86,
+     "timing": "ctc"
+    },
+    {
+     "i": 18,
+     "word": "ءَايَٰتٞ",
+     "start": 24.935,
+     "end": 26.175,
+     "abs_start": 74.86,
+     "abs_end": 76.1,
+     "timing": "ctc"
+    },
+    {
+     "i": 19,
+     "word": "لِّقَوۡمٖ",
+     "start": 26.175,
+     "end": 27.975,
+     "abs_start": 76.1,
+     "abs_end": 77.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 20,
+     "word": "يَعۡقِلُونَ",
+     "start": 27.975,
+     "end": 30.195,
+     "abs_start": 77.9,
+     "abs_end": 80.12,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 6,
+   "file": "045_006.mp3",
+   "text": "تِلۡكَ ءَايَٰتُ ٱللَّهِ نَتۡلُوهَا عَلَيۡكَ بِٱلۡحَقِّۖ فَبِأَيِّ حَدِيثِۭ بَعۡدَ ٱللَّهِ وَءَايَٰتِهِۦ يُؤۡمِنُونَ",
+   "start": 80.5,
+   "end": 96.615,
+   "duration": 16.115,
+   "words": [
+    {
+     "i": 1,
+     "word": "تِلۡكَ",
+     "start": 0.4,
+     "end": 1.04,
+     "abs_start": 80.9,
+     "abs_end": 81.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ءَايَٰتُ",
+     "start": 1.04,
+     "end": 2.18,
+     "abs_start": 81.54,
+     "abs_end": 82.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱللَّهِ",
+     "start": 2.18,
+     "end": 3.14,
+     "abs_start": 82.68,
+     "abs_end": 83.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "نَتۡلُوهَا",
+     "start": 3.14,
+     "end": 4.5,
+     "abs_start": 83.64,
+     "abs_end": 85.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "عَلَيۡكَ",
+     "start": 4.5,
+     "end": 5.42,
+     "abs_start": 85.0,
+     "abs_end": 85.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "بِٱلۡحَقِّۖ",
+     "start": 5.42,
+     "end": 6.54,
+     "abs_start": 85.92,
+     "abs_end": 87.04,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "فَبِأَيِّ",
+     "start": 7.26,
+     "end": 8.4,
+     "abs_start": 87.76,
+     "abs_end": 88.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "حَدِيثِۭ",
+     "start": 8.4,
+     "end": 9.96,
+     "abs_start": 88.9,
+     "abs_end": 90.46,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "بَعۡدَ",
+     "start": 9.96,
+     "end": 10.66,
+     "abs_start": 90.46,
+     "abs_end": 91.16,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "ٱللَّهِ",
+     "start": 10.66,
+     "end": 11.58,
+     "abs_start": 91.16,
+     "abs_end": 92.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "وَءَايَٰتِهِۦ",
+     "start": 11.58,
+     "end": 13.44,
+     "abs_start": 92.08,
+     "abs_end": 93.94,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "يُؤۡمِنُونَ",
+     "start": 13.44,
+     "end": 15.93,
+     "abs_start": 93.94,
+     "abs_end": 96.43,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 7,
+   "file": "045_007.mp3",
+   "text": "وَيۡلٞ لِّكُلِّ أَفَّاكٍ أَثِيمٖ",
+   "start": 96.615,
+   "end": 102.845,
+   "duration": 6.23,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَيۡلٞ",
+     "start": 0.365,
+     "end": 1.245,
+     "abs_start": 96.98,
+     "abs_end": 97.86,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "لِّكُلِّ",
+     "start": 1.245,
+     "end": 2.205,
+     "abs_start": 97.86,
+     "abs_end": 98.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "أَفَّاكٍ",
+     "start": 2.205,
+     "end": 3.425,
+     "abs_start": 98.82,
+     "abs_end": 100.04,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "أَثِيمٖ",
+     "start": 3.425,
+     "end": 5.965,
+     "abs_start": 100.04,
+     "abs_end": 102.58,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 8,
+   "file": "045_008.mp3",
+   "text": "يَسۡمَعُ ءَايَٰتِ ٱللَّهِ تُتۡلَىٰ عَلَيۡهِ ثُمَّ يُصِرُّ مُسۡتَكۡبِرٗا كَأَن لَّمۡ يَسۡمَعۡهَاۖ فَبَشِّرۡهُ بِعَذَابٍ أَلِيمٖ",
+   "start": 102.845,
+   "end": 122.98,
+   "duration": 20.135,
+   "words": [
+    {
+     "i": 1,
+     "word": "يَسۡمَعُ",
+     "start": 0.315,
+     "end": 1.215,
+     "abs_start": 103.16,
+     "abs_end": 104.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ءَايَٰتِ",
+     "start": 1.215,
+     "end": 2.295,
+     "abs_start": 104.06,
+     "abs_end": 105.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱللَّهِ",
+     "start": 2.295,
+     "end": 3.235,
+     "abs_start": 105.14,
+     "abs_end": 106.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "تُتۡلَىٰ",
+     "start": 3.235,
+     "end": 4.155,
+     "abs_start": 106.08,
+     "abs_end": 107.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "عَلَيۡهِ",
+     "start": 4.155,
+     "end": 5.815,
+     "abs_start": 107.0,
+     "abs_end": 108.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ثُمَّ",
+     "start": 6.395,
+     "end": 7.395,
+     "abs_start": 109.24,
+     "abs_end": 110.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "يُصِرُّ",
+     "start": 7.395,
+     "end": 8.295,
+     "abs_start": 110.24,
+     "abs_end": 111.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "مُسۡتَكۡبِرٗا",
+     "start": 8.295,
+     "end": 10.275,
+     "abs_start": 111.14,
+     "abs_end": 113.12,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "كَأَن",
+     "start": 10.275,
+     "end": 10.975,
+     "abs_start": 113.12,
+     "abs_end": 113.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "لَّمۡ",
+     "start": 10.975,
+     "end": 11.435,
+     "abs_start": 113.82,
+     "abs_end": 114.28,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "يَسۡمَعۡهَاۖ",
+     "start": 11.435,
+     "end": 13.025,
+     "abs_start": 114.28,
+     "abs_end": 115.87,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "فَبَشِّرۡهُ",
+     "start": 13.455,
+     "end": 14.795,
+     "abs_start": 116.3,
+     "abs_end": 117.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "بِعَذَابٍ",
+     "start": 14.795,
+     "end": 15.915,
+     "abs_start": 117.64,
+     "abs_end": 118.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "أَلِيمٖ",
+     "start": 15.915,
+     "end": 18.275,
+     "abs_start": 118.76,
+     "abs_end": 121.12,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 9,
+   "file": "045_009.mp3",
+   "text": "وَإِذَا عَلِمَ مِنۡ ءَايَٰتِنَا شَيۡـًٔا ٱتَّخَذَهَا هُزُوًاۚ أُوْلَـٰٓئِكَ لَهُمۡ عَذَابٞ مُّهِينٞ",
+   "start": 122.98,
+   "end": 135.39,
+   "duration": 12.41,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَإِذَا",
+     "start": 0.12,
+     "end": 1.04,
+     "abs_start": 123.1,
+     "abs_end": 124.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "عَلِمَ",
+     "start": 1.04,
+     "end": 1.68,
+     "abs_start": 124.02,
+     "abs_end": 124.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِنۡ",
+     "start": 1.68,
+     "end": 2.1,
+     "abs_start": 124.66,
+     "abs_end": 125.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ءَايَٰتِنَا",
+     "start": 2.1,
+     "end": 3.74,
+     "abs_start": 125.08,
+     "abs_end": 126.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "شَيۡـًٔا",
+     "start": 3.74,
+     "end": 4.5,
+     "abs_start": 126.72,
+     "abs_end": 127.48,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ٱتَّخَذَهَا",
+     "start": 4.5,
+     "end": 6.0,
+     "abs_start": 127.48,
+     "abs_end": 128.98,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "هُزُوًاۚ",
+     "start": 6.0,
+     "end": 6.86,
+     "abs_start": 128.98,
+     "abs_end": 129.84,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "أُوْلَـٰٓئِكَ",
+     "start": 6.86,
+     "end": 8.58,
+     "abs_start": 129.84,
+     "abs_end": 131.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "لَهُمۡ",
+     "start": 8.58,
+     "end": 9.22,
+     "abs_start": 131.56,
+     "abs_end": 132.2,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "عَذَابٞ",
+     "start": 9.22,
+     "end": 10.72,
+     "abs_start": 132.2,
+     "abs_end": 133.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "مُّهِينٞ",
+     "start": 10.72,
+     "end": 12.08,
+     "abs_start": 133.7,
+     "abs_end": 135.06,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 10,
+   "file": "045_010.mp3",
+   "text": "مِّن وَرَآئِهِمۡ جَهَنَّمُۖ وَلَا يُغۡنِي عَنۡهُم مَّا كَسَبُواْ شَيۡـٔٗا وَلَا مَا ٱتَّخَذُواْ مِن دُونِ ٱللَّهِ أَوۡلِيَآءَۖ وَلَهُمۡ عَذَابٌ عَظِيمٌ",
+   "start": 135.39,
+   "end": 159.72,
+   "duration": 24.33,
+   "words": [
+    {
+     "i": 1,
+     "word": "مِّن",
+     "start": 0.37,
+     "end": 0.69,
+     "abs_start": 135.76,
+     "abs_end": 136.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "وَرَآئِهِمۡ",
+     "start": 0.69,
+     "end": 2.79,
+     "abs_start": 136.08,
+     "abs_end": 138.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "جَهَنَّمُۖ",
+     "start": 2.79,
+     "end": 5.55,
+     "abs_start": 138.18,
+     "abs_end": 140.94,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "وَلَا",
+     "start": 6.35,
+     "end": 7.01,
+     "abs_start": 141.74,
+     "abs_end": 142.4,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "يُغۡنِي",
+     "start": 7.01,
+     "end": 7.89,
+     "abs_start": 142.4,
+     "abs_end": 143.28,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "عَنۡهُم",
+     "start": 7.89,
+     "end": 9.19,
+     "abs_start": 143.28,
+     "abs_end": 144.58,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "مَّا",
+     "start": 9.19,
+     "end": 9.63,
+     "abs_start": 144.58,
+     "abs_end": 145.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "كَسَبُواْ",
+     "start": 9.63,
+     "end": 10.53,
+     "abs_start": 145.02,
+     "abs_end": 145.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "شَيۡـٔٗا",
+     "start": 10.53,
+     "end": 11.49,
+     "abs_start": 145.92,
+     "abs_end": 146.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "وَلَا",
+     "start": 12.43,
+     "end": 13.05,
+     "abs_start": 147.82,
+     "abs_end": 148.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "مَا",
+     "start": 13.05,
+     "end": 13.17,
+     "abs_start": 148.44,
+     "abs_end": 148.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "ٱتَّخَذُواْ",
+     "start": 13.17,
+     "end": 14.45,
+     "abs_start": 148.56,
+     "abs_end": 149.84,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "مِن",
+     "start": 14.45,
+     "end": 15.37,
+     "abs_start": 149.84,
+     "abs_end": 150.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "دُونِ",
+     "start": 15.37,
+     "end": 16.05,
+     "abs_start": 150.76,
+     "abs_end": 151.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "ٱللَّهِ",
+     "start": 16.05,
+     "end": 16.83,
+     "abs_start": 151.44,
+     "abs_end": 152.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "أَوۡلِيَآءَۖ",
+     "start": 16.83,
+     "end": 19.17,
+     "abs_start": 152.22,
+     "abs_end": 154.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 17,
+     "word": "وَلَهُمۡ",
+     "start": 19.99,
+     "end": 20.87,
+     "abs_start": 155.38,
+     "abs_end": 156.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 18,
+     "word": "عَذَابٌ",
+     "start": 20.87,
+     "end": 21.95,
+     "abs_start": 156.26,
+     "abs_end": 157.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 19,
+     "word": "عَظِيمٌ",
+     "start": 21.95,
+     "end": 23.91,
+     "abs_start": 157.34,
+     "abs_end": 159.3,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 11,
+   "file": "045_011.mp3",
+   "text": "هَٰذَا هُدٗىۖ وَٱلَّذِينَ كَفَرُواْ بِـَٔايَٰتِ رَبِّهِمۡ لَهُمۡ عَذَابٞ مِّن رِّجۡزٍ أَلِيمٌ",
+   "start": 159.72,
+   "end": 175.54,
+   "duration": 15.82,
+   "words": [
+    {
+     "i": 1,
+     "word": "هَٰذَا",
+     "start": 0.44,
+     "end": 1.28,
+     "abs_start": 160.16,
+     "abs_end": 161.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "هُدٗىۖ",
+     "start": 1.28,
+     "end": 2.36,
+     "abs_start": 161.0,
+     "abs_end": 162.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "وَٱلَّذِينَ",
+     "start": 2.36,
+     "end": 3.72,
+     "abs_start": 162.08,
+     "abs_end": 163.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "كَفَرُواْ",
+     "start": 3.72,
+     "end": 4.64,
+     "abs_start": 163.44,
+     "abs_end": 164.36,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "بِـَٔايَٰتِ",
+     "start": 4.64,
+     "end": 5.96,
+     "abs_start": 164.36,
+     "abs_end": 165.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "رَبِّهِمۡ",
+     "start": 5.96,
+     "end": 7.19,
+     "abs_start": 165.68,
+     "abs_end": 166.91,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "لَهُمۡ",
+     "start": 8.04,
+     "end": 8.68,
+     "abs_start": 167.76,
+     "abs_end": 168.4,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "عَذَابٞ",
+     "start": 8.68,
+     "end": 10.22,
+     "abs_start": 168.4,
+     "abs_end": 169.94,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "مِّن",
+     "start": 10.22,
+     "end": 10.68,
+     "abs_start": 169.94,
+     "abs_end": 170.4,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "رِّجۡزٍ",
+     "start": 10.68,
+     "end": 11.5,
+     "abs_start": 170.4,
+     "abs_end": 171.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "أَلِيمٌ",
+     "start": 11.5,
+     "end": 13.89,
+     "abs_start": 171.22,
+     "abs_end": 173.61,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 12,
+   "file": "045_012.mp3",
+   "text": "۞ٱللَّهُ ٱلَّذِي سَخَّرَ لَكُمُ ٱلۡبَحۡرَ لِتَجۡرِيَ ٱلۡفُلۡكُ فِيهِ بِأَمۡرِهِۦ وَلِتَبۡتَغُواْ مِن فَضۡلِهِۦ وَلَعَلَّكُمۡ تَشۡكُرُونَ",
+   "start": 175.54,
+   "end": 192.68,
+   "duration": 17.14,
+   "words": [
+    {
+     "i": 1,
+     "word": "۞ٱللَّهُ",
+     "start": 0.12,
+     "end": 1.1,
+     "abs_start": 175.66,
+     "abs_end": 176.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلَّذِي",
+     "start": 1.1,
+     "end": 2.08,
+     "abs_start": 176.64,
+     "abs_end": 177.62,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "سَخَّرَ",
+     "start": 2.08,
+     "end": 2.94,
+     "abs_start": 177.62,
+     "abs_end": 178.48,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "لَكُمُ",
+     "start": 2.94,
+     "end": 3.56,
+     "abs_start": 178.48,
+     "abs_end": 179.1,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلۡبَحۡرَ",
+     "start": 3.56,
+     "end": 4.5,
+     "abs_start": 179.1,
+     "abs_end": 180.04,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "لِتَجۡرِيَ",
+     "start": 4.5,
+     "end": 5.44,
+     "abs_start": 180.04,
+     "abs_end": 180.98,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱلۡفُلۡكُ",
+     "start": 5.44,
+     "end": 6.5,
+     "abs_start": 180.98,
+     "abs_end": 182.04,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "فِيهِ",
+     "start": 6.5,
+     "end": 7.18,
+     "abs_start": 182.04,
+     "abs_end": 182.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "بِأَمۡرِهِۦ",
+     "start": 7.18,
+     "end": 8.12,
+     "abs_start": 182.72,
+     "abs_end": 183.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "وَلِتَبۡتَغُواْ",
+     "start": 9.08,
+     "end": 10.6,
+     "abs_start": 184.62,
+     "abs_end": 186.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "مِن",
+     "start": 10.6,
+     "end": 11.42,
+     "abs_start": 186.14,
+     "abs_end": 186.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "فَضۡلِهِۦ",
+     "start": 11.42,
+     "end": 12.54,
+     "abs_start": 186.96,
+     "abs_end": 188.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "وَلَعَلَّكُمۡ",
+     "start": 12.54,
+     "end": 14.06,
+     "abs_start": 188.08,
+     "abs_end": 189.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "تَشۡكُرُونَ",
+     "start": 14.06,
+     "end": 16.29,
+     "abs_start": 189.6,
+     "abs_end": 191.83,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 13,
+   "file": "045_013.mp3",
+   "text": "وَسَخَّرَ لَكُم مَّا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِ جَمِيعٗا مِّنۡهُۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَتَفَكَّرُونَ",
+   "start": 192.68,
+   "end": 211.86,
+   "duration": 19.18,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَسَخَّرَ",
+     "start": 0.12,
+     "end": 1.18,
+     "abs_start": 192.8,
+     "abs_end": 193.86,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "لَكُم",
+     "start": 1.18,
+     "end": 2.2,
+     "abs_start": 193.86,
+     "abs_end": 194.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مَّا",
+     "start": 2.2,
+     "end": 2.62,
+     "abs_start": 194.88,
+     "abs_end": 195.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "فِي",
+     "start": 2.62,
+     "end": 2.82,
+     "abs_start": 195.3,
+     "abs_end": 195.5,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "start": 2.82,
+     "end": 4.38,
+     "abs_start": 195.5,
+     "abs_end": 197.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "وَمَا",
+     "start": 4.38,
+     "end": 5.04,
+     "abs_start": 197.06,
+     "abs_end": 197.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "فِي",
+     "start": 5.04,
+     "end": 5.26,
+     "abs_start": 197.72,
+     "abs_end": 197.94,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلۡأَرۡضِ",
+     "start": 5.26,
+     "end": 6.16,
+     "abs_start": 197.94,
+     "abs_end": 198.84,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "جَمِيعٗا",
+     "start": 6.16,
+     "end": 7.88,
+     "abs_start": 198.84,
+     "abs_end": 200.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "مِّنۡهُۚ",
+     "start": 7.88,
+     "end": 8.23,
+     "abs_start": 200.56,
+     "abs_end": 200.91,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "إِنَّ",
+     "start": 9.14,
+     "end": 10.0,
+     "abs_start": 201.82,
+     "abs_end": 202.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "فِي",
+     "start": 10.0,
+     "end": 10.4,
+     "abs_start": 202.68,
+     "abs_end": 203.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "ذَٰلِكَ",
+     "start": 10.4,
+     "end": 11.28,
+     "abs_start": 203.08,
+     "abs_end": 203.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "لَأٓيَٰتٖ",
+     "start": 11.28,
+     "end": 12.76,
+     "abs_start": 203.96,
+     "abs_end": 205.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "لِّقَوۡمٖ",
+     "start": 12.76,
+     "end": 14.28,
+     "abs_start": 205.44,
+     "abs_end": 206.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "يَتَفَكَّرُونَ",
+     "start": 14.28,
+     "end": 17.56,
+     "abs_start": 206.96,
+     "abs_end": 210.24,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 14,
+   "file": "045_014.mp3",
+   "text": "قُل لِّلَّذِينَ ءَامَنُواْ يَغۡفِرُواْ لِلَّذِينَ لَا يَرۡجُونَ أَيَّامَ ٱللَّهِ لِيَجۡزِيَ قَوۡمَۢا بِمَا كَانُواْ يَكۡسِبُونَ",
+   "start": 211.86,
+   "end": 229.42,
+   "duration": 17.56,
+   "words": [
+    {
+     "i": 1,
+     "word": "قُل",
+     "start": 0.12,
+     "end": 0.56,
+     "abs_start": 211.98,
+     "abs_end": 212.42,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "لِّلَّذِينَ",
+     "start": 0.56,
+     "end": 2.06,
+     "abs_start": 212.42,
+     "abs_end": 213.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ءَامَنُواْ",
+     "start": 2.06,
+     "end": 3.04,
+     "abs_start": 213.92,
+     "abs_end": 214.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "يَغۡفِرُواْ",
+     "start": 3.04,
+     "end": 3.92,
+     "abs_start": 214.9,
+     "abs_end": 215.78,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "لِلَّذِينَ",
+     "start": 3.92,
+     "end": 5.24,
+     "abs_start": 215.78,
+     "abs_end": 217.1,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "لَا",
+     "start": 5.24,
+     "end": 5.7,
+     "abs_start": 217.1,
+     "abs_end": 217.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "يَرۡجُونَ",
+     "start": 5.7,
+     "end": 6.7,
+     "abs_start": 217.56,
+     "abs_end": 218.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "أَيَّامَ",
+     "start": 6.7,
+     "end": 7.9,
+     "abs_start": 218.56,
+     "abs_end": 219.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "ٱللَّهِ",
+     "start": 7.9,
+     "end": 9.79,
+     "abs_start": 219.76,
+     "abs_end": 221.65,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "لِيَجۡزِيَ",
+     "start": 10.72,
+     "end": 11.86,
+     "abs_start": 222.58,
+     "abs_end": 223.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "قَوۡمَۢا",
+     "start": 11.86,
+     "end": 13.22,
+     "abs_start": 223.72,
+     "abs_end": 225.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "بِمَا",
+     "start": 13.22,
+     "end": 13.9,
+     "abs_start": 225.08,
+     "abs_end": 225.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "كَانُواْ",
+     "start": 13.9,
+     "end": 14.78,
+     "abs_start": 225.76,
+     "abs_end": 226.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "يَكۡسِبُونَ",
+     "start": 14.78,
+     "end": 17.02,
+     "abs_start": 226.64,
+     "abs_end": 228.88,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 15,
+   "file": "045_015.mp3",
+   "text": "مَنۡ عَمِلَ صَٰلِحٗا فَلِنَفۡسِهِۦۖ وَمَنۡ أَسَآءَ فَعَلَيۡهَاۖ ثُمَّ إِلَىٰ رَبِّكُمۡ تُرۡجَعُونَ",
+   "start": 229.42,
+   "end": 245.38,
+   "duration": 15.96,
+   "words": [
+    {
+     "i": 1,
+     "word": "مَنۡ",
+     "start": 0.12,
+     "end": 0.54,
+     "abs_start": 229.54,
+     "abs_end": 229.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "عَمِلَ",
+     "start": 0.54,
+     "end": 1.22,
+     "abs_start": 229.96,
+     "abs_end": 230.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "صَٰلِحٗا",
+     "start": 1.22,
+     "end": 3.1,
+     "abs_start": 230.64,
+     "abs_end": 232.52,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "فَلِنَفۡسِهِۦۖ",
+     "start": 3.1,
+     "end": 4.66,
+     "abs_start": 232.52,
+     "abs_end": 234.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "وَمَنۡ",
+     "start": 4.66,
+     "end": 5.24,
+     "abs_start": 234.08,
+     "abs_end": 234.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "أَسَآءَ",
+     "start": 5.24,
+     "end": 7.74,
+     "abs_start": 234.66,
+     "abs_end": 237.16,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "فَعَلَيۡهَاۖ",
+     "start": 7.74,
+     "end": 9.25,
+     "abs_start": 237.16,
+     "abs_end": 238.67,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ثُمَّ",
+     "start": 9.82,
+     "end": 11.12,
+     "abs_start": 239.24,
+     "abs_end": 240.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "إِلَىٰ",
+     "start": 11.12,
+     "end": 11.76,
+     "abs_start": 240.54,
+     "abs_end": 241.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "رَبِّكُمۡ",
+     "start": 11.76,
+     "end": 12.92,
+     "abs_start": 241.18,
+     "abs_end": 242.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "تُرۡجَعُونَ",
+     "start": 12.92,
+     "end": 15.16,
+     "abs_start": 242.34,
+     "abs_end": 244.58,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 16,
+   "file": "045_016.mp3",
+   "text": "وَلَقَدۡ ءَاتَيۡنَا بَنِيٓ إِسۡرَـٰٓءِيلَ ٱلۡكِتَٰبَ وَٱلۡحُكۡمَ وَٱلنُّبُوَّةَ وَرَزَقۡنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلۡنَٰهُمۡ عَلَى ٱلۡعَٰلَمِينَ",
+   "start": 245.38,
+   "end": 268.465,
+   "duration": 23.085,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَلَقَدۡ",
+     "start": 0.12,
+     "end": 1.16,
+     "abs_start": 245.5,
+     "abs_end": 246.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ءَاتَيۡنَا",
+     "start": 1.16,
+     "end": 2.32,
+     "abs_start": 246.54,
+     "abs_end": 247.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "بَنِيٓ",
+     "start": 2.32,
+     "end": 3.3,
+     "abs_start": 247.7,
+     "abs_end": 248.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "إِسۡرَـٰٓءِيلَ",
+     "start": 3.3,
+     "end": 5.16,
+     "abs_start": 248.68,
+     "abs_end": 250.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلۡكِتَٰبَ",
+     "start": 5.16,
+     "end": 6.4,
+     "abs_start": 250.54,
+     "abs_end": 251.78,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "وَٱلۡحُكۡمَ",
+     "start": 6.4,
+     "end": 7.52,
+     "abs_start": 251.78,
+     "abs_end": 252.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "وَٱلنُّبُوَّةَ",
+     "start": 7.52,
+     "end": 10.72,
+     "abs_start": 252.9,
+     "abs_end": 256.1,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "وَرَزَقۡنَٰهُم",
+     "start": 11.56,
+     "end": 13.8,
+     "abs_start": 256.94,
+     "abs_end": 259.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "مِّنَ",
+     "start": 13.8,
+     "end": 14.26,
+     "abs_start": 259.18,
+     "abs_end": 259.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "ٱلطَّيِّبَٰتِ",
+     "start": 14.26,
+     "end": 16.84,
+     "abs_start": 259.64,
+     "abs_end": 262.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "وَفَضَّلۡنَٰهُمۡ",
+     "start": 18.08,
+     "end": 20.12,
+     "abs_start": 263.46,
+     "abs_end": 265.5,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "عَلَى",
+     "start": 20.12,
+     "end": 20.54,
+     "abs_start": 265.5,
+     "abs_end": 265.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "ٱلۡعَٰلَمِينَ",
+     "start": 20.54,
+     "end": 22.8,
+     "abs_start": 265.92,
+     "abs_end": 268.18,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 17,
+   "file": "045_017.mp3",
+   "text": "وَءَاتَيۡنَٰهُم بَيِّنَٰتٖ مِّنَ ٱلۡأَمۡرِۖ فَمَا ٱخۡتَلَفُوٓاْ إِلَّا مِنۢ بَعۡدِ مَا جَآءَهُمُ ٱلۡعِلۡمُ بَغۡيَۢا بَيۡنَهُمۡۚ إِنَّ رَبَّكَ يَقۡضِي بَيۡنَهُمۡ يَوۡمَ ٱلۡقِيَٰمَةِ فِيمَا كَانُواْ فِيهِ يَخۡتَلِفُونَ",
+   "start": 268.465,
+   "end": 306.58,
+   "duration": 38.115,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَءَاتَيۡنَٰهُم",
+     "start": 0.315,
+     "end": 2.875,
+     "abs_start": 268.78,
+     "abs_end": 271.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "بَيِّنَٰتٖ",
+     "start": 2.875,
+     "end": 4.815,
+     "abs_start": 271.34,
+     "abs_end": 273.28,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِّنَ",
+     "start": 4.815,
+     "end": 5.275,
+     "abs_start": 273.28,
+     "abs_end": 273.74,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱلۡأَمۡرِۖ",
+     "start": 5.275,
+     "end": 6.155,
+     "abs_start": 273.74,
+     "abs_end": 274.62,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "فَمَا",
+     "start": 6.155,
+     "end": 6.535,
+     "abs_start": 274.62,
+     "abs_end": 275.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ٱخۡتَلَفُوٓاْ",
+     "start": 6.535,
+     "end": 9.695,
+     "abs_start": 275.0,
+     "abs_end": 278.16,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "إِلَّا",
+     "start": 9.695,
+     "end": 10.515,
+     "abs_start": 278.16,
+     "abs_end": 278.98,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "مِنۢ",
+     "start": 10.515,
+     "end": 11.335,
+     "abs_start": 278.98,
+     "abs_end": 279.8,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "بَعۡدِ",
+     "start": 11.335,
+     "end": 11.995,
+     "abs_start": 279.8,
+     "abs_end": 280.46,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "مَا",
+     "start": 11.995,
+     "end": 12.435,
+     "abs_start": 280.46,
+     "abs_end": 280.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "جَآءَهُمُ",
+     "start": 12.435,
+     "end": 19.555,
+     "abs_start": 280.9,
+     "abs_end": 288.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "ٱلۡعِلۡمُ",
+     "start": 19.555,
+     "end": 20.475,
+     "abs_start": 288.02,
+     "abs_end": 288.94,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "بَغۡيَۢا",
+     "start": 20.475,
+     "end": 21.775,
+     "abs_start": 288.94,
+     "abs_end": 290.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "بَيۡنَهُمۡۚ",
+     "start": 21.775,
+     "end": 22.945,
+     "abs_start": 290.24,
+     "abs_end": 291.41,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "إِنَّ",
+     "start": 23.935,
+     "end": 24.875,
+     "abs_start": 292.4,
+     "abs_end": 293.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "رَبَّكَ",
+     "start": 24.875,
+     "end": 25.795,
+     "abs_start": 293.34,
+     "abs_end": 294.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 17,
+     "word": "يَقۡضِي",
+     "start": 25.795,
+     "end": 26.715,
+     "abs_start": 294.26,
+     "abs_end": 295.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 18,
+     "word": "بَيۡنَهُمۡ",
+     "start": 26.715,
+     "end": 27.835,
+     "abs_start": 295.18,
+     "abs_end": 296.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 19,
+     "word": "يَوۡمَ",
+     "start": 27.835,
+     "end": 28.335,
+     "abs_start": 296.3,
+     "abs_end": 296.8,
+     "timing": "ctc"
+    },
+    {
+     "i": 20,
+     "word": "ٱلۡقِيَٰمَةِ",
+     "start": 28.335,
+     "end": 29.795,
+     "abs_start": 296.8,
+     "abs_end": 298.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 21,
+     "word": "فِيمَا",
+     "start": 30.655,
+     "end": 31.515,
+     "abs_start": 299.12,
+     "abs_end": 299.98,
+     "timing": "ctc"
+    },
+    {
+     "i": 22,
+     "word": "كَانُواْ",
+     "start": 31.515,
+     "end": 32.395,
+     "abs_start": 299.98,
+     "abs_end": 300.86,
+     "timing": "ctc"
+    },
+    {
+     "i": 23,
+     "word": "فِيهِ",
+     "start": 32.395,
+     "end": 33.095,
+     "abs_start": 300.86,
+     "abs_end": 301.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 24,
+     "word": "يَخۡتَلِفُونَ",
+     "start": 33.095,
+     "end": 35.705,
+     "abs_start": 301.56,
+     "abs_end": 304.17,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 18,
+   "file": "045_018.mp3",
+   "text": "ثُمَّ جَعَلۡنَٰكَ عَلَىٰ شَرِيعَةٖ مِّنَ ٱلۡأَمۡرِ فَٱتَّبِعۡهَا وَلَا تَتَّبِعۡ أَهۡوَآءَ ٱلَّذِينَ لَا يَعۡلَمُونَ",
+   "start": 306.58,
+   "end": 322.84,
+   "duration": 16.26,
+   "words": [
+    {
+     "i": 1,
+     "word": "ثُمَّ",
+     "start": 0.12,
+     "end": 1.12,
+     "abs_start": 306.7,
+     "abs_end": 307.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "جَعَلۡنَٰكَ",
+     "start": 1.12,
+     "end": 2.46,
+     "abs_start": 307.7,
+     "abs_end": 309.04,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "عَلَىٰ",
+     "start": 2.46,
+     "end": 3.14,
+     "abs_start": 309.04,
+     "abs_end": 309.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "شَرِيعَةٖ",
+     "start": 3.14,
+     "end": 4.8,
+     "abs_start": 309.72,
+     "abs_end": 311.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "مِّنَ",
+     "start": 4.8,
+     "end": 5.22,
+     "abs_start": 311.38,
+     "abs_end": 311.8,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ٱلۡأَمۡرِ",
+     "start": 5.22,
+     "end": 6.12,
+     "abs_start": 311.8,
+     "abs_end": 312.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "فَٱتَّبِعۡهَا",
+     "start": 6.12,
+     "end": 7.7,
+     "abs_start": 312.7,
+     "abs_end": 314.28,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "وَلَا",
+     "start": 7.7,
+     "end": 8.38,
+     "abs_start": 314.28,
+     "abs_end": 314.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "تَتَّبِعۡ",
+     "start": 8.38,
+     "end": 9.46,
+     "abs_start": 314.96,
+     "abs_end": 316.04,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "أَهۡوَآءَ",
+     "start": 9.46,
+     "end": 11.06,
+     "abs_start": 316.04,
+     "abs_end": 317.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "ٱلَّذِينَ",
+     "start": 11.06,
+     "end": 12.04,
+     "abs_start": 317.64,
+     "abs_end": 318.62,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "لَا",
+     "start": 12.04,
+     "end": 12.48,
+     "abs_start": 318.62,
+     "abs_end": 319.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "يَعۡلَمُونَ",
+     "start": 12.48,
+     "end": 15.07,
+     "abs_start": 319.06,
+     "abs_end": 321.65,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 19,
+   "file": "045_019.mp3",
+   "text": "إِنَّهُمۡ لَن يُغۡنُواْ عَنكَ مِنَ ٱللَّهِ شَيۡـٔٗاۚ وَإِنَّ ٱلظَّـٰلِمِينَ بَعۡضُهُمۡ أَوۡلِيَآءُ بَعۡضٖۖ وَٱللَّهُ وَلِيُّ ٱلۡمُتَّقِينَ",
+   "start": 322.84,
+   "end": 343.84,
+   "duration": 21.0,
+   "words": [
+    {
+     "i": 1,
+     "word": "إِنَّهُمۡ",
+     "start": 0.12,
+     "end": 1.42,
+     "abs_start": 322.96,
+     "abs_end": 324.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "لَن",
+     "start": 1.42,
+     "end": 2.22,
+     "abs_start": 324.26,
+     "abs_end": 325.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "يُغۡنُواْ",
+     "start": 2.22,
+     "end": 3.12,
+     "abs_start": 325.06,
+     "abs_end": 325.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "عَنكَ",
+     "start": 3.12,
+     "end": 4.08,
+     "abs_start": 325.96,
+     "abs_end": 326.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "مِنَ",
+     "start": 4.08,
+     "end": 4.42,
+     "abs_start": 326.92,
+     "abs_end": 327.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ٱللَّهِ",
+     "start": 4.42,
+     "end": 5.5,
+     "abs_start": 327.26,
+     "abs_end": 328.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "شَيۡـٔٗاۚ",
+     "start": 5.5,
+     "end": 6.53,
+     "abs_start": 328.34,
+     "abs_end": 329.37,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "وَإِنَّ",
+     "start": 7.9,
+     "end": 9.16,
+     "abs_start": 330.74,
+     "abs_end": 332.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "ٱلظَّـٰلِمِينَ",
+     "start": 9.16,
+     "end": 10.74,
+     "abs_start": 332.0,
+     "abs_end": 333.58,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "بَعۡضُهُمۡ",
+     "start": 10.74,
+     "end": 11.88,
+     "abs_start": 333.58,
+     "abs_end": 334.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "أَوۡلِيَآءُ",
+     "start": 11.88,
+     "end": 13.78,
+     "abs_start": 334.72,
+     "abs_end": 336.62,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "بَعۡضٖۖ",
+     "start": 13.78,
+     "end": 14.2,
+     "abs_start": 336.62,
+     "abs_end": 337.04,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "وَٱللَّهُ",
+     "start": 15.18,
+     "end": 16.34,
+     "abs_start": 338.02,
+     "abs_end": 339.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "وَلِيُّ",
+     "start": 16.34,
+     "end": 17.24,
+     "abs_start": 339.18,
+     "abs_end": 340.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "ٱلۡمُتَّقِينَ",
+     "start": 17.24,
+     "end": 19.89,
+     "abs_start": 340.08,
+     "abs_end": 342.73,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 20,
+   "file": "045_020.mp3",
+   "text": "هَٰذَا بَصَـٰٓئِرُ لِلنَّاسِ وَهُدٗى وَرَحۡمَةٞ لِّقَوۡمٖ يُوقِنُونَ",
+   "start": 343.84,
+   "end": 356.28,
+   "duration": 12.44,
+   "words": [
+    {
+     "i": 1,
+     "word": "هَٰذَا",
+     "start": 0.12,
+     "end": 0.98,
+     "abs_start": 343.96,
+     "abs_end": 344.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "بَصَـٰٓئِرُ",
+     "start": 0.98,
+     "end": 2.88,
+     "abs_start": 344.82,
+     "abs_end": 346.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "لِلنَّاسِ",
+     "start": 2.88,
+     "end": 4.42,
+     "abs_start": 346.72,
+     "abs_end": 348.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "وَهُدٗى",
+     "start": 4.42,
+     "end": 5.7,
+     "abs_start": 348.26,
+     "abs_end": 349.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "وَرَحۡمَةٞ",
+     "start": 5.7,
+     "end": 7.08,
+     "abs_start": 349.54,
+     "abs_end": 350.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "لِّقَوۡمٖ",
+     "start": 7.08,
+     "end": 8.62,
+     "abs_start": 350.92,
+     "abs_end": 352.46,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "يُوقِنُونَ",
+     "start": 8.62,
+     "end": 10.93,
+     "abs_start": 352.46,
+     "abs_end": 354.77,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 21,
+   "file": "045_021.mp3",
+   "text": "أَمۡ حَسِبَ ٱلَّذِينَ ٱجۡتَرَحُواْ ٱلسَّيِّـَٔاتِ أَن نَّجۡعَلَهُمۡ كَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ سَوَآءٗ مَّحۡيَاهُمۡ وَمَمَاتُهُمۡۚ سَآءَ مَا يَحۡكُمُونَ",
+   "start": 356.28,
+   "end": 386.92,
+   "duration": 30.64,
+   "words": [
+    {
+     "i": 1,
+     "word": "أَمۡ",
+     "start": 0.12,
+     "end": 0.56,
+     "abs_start": 356.4,
+     "abs_end": 356.84,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "حَسِبَ",
+     "start": 0.56,
+     "end": 1.18,
+     "abs_start": 356.84,
+     "abs_end": 357.46,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱلَّذِينَ",
+     "start": 1.18,
+     "end": 2.22,
+     "abs_start": 357.46,
+     "abs_end": 358.5,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱجۡتَرَحُواْ",
+     "start": 2.22,
+     "end": 3.22,
+     "abs_start": 358.5,
+     "abs_end": 359.5,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلسَّيِّـَٔاتِ",
+     "start": 3.22,
+     "end": 4.78,
+     "abs_start": 359.5,
+     "abs_end": 361.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "أَن",
+     "start": 4.78,
+     "end": 5.64,
+     "abs_start": 361.06,
+     "abs_end": 361.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "نَّجۡعَلَهُمۡ",
+     "start": 5.64,
+     "end": 6.98,
+     "abs_start": 361.92,
+     "abs_end": 363.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "كَٱلَّذِينَ",
+     "start": 6.98,
+     "end": 8.32,
+     "abs_start": 363.26,
+     "abs_end": 364.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "ءَامَنُواْ",
+     "start": 8.32,
+     "end": 9.42,
+     "abs_start": 364.6,
+     "abs_end": 365.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "وَعَمِلُواْ",
+     "start": 9.42,
+     "end": 10.22,
+     "abs_start": 365.7,
+     "abs_end": 366.5,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "ٱلصَّـٰلِحَٰتِ",
+     "start": 10.22,
+     "end": 12.6,
+     "abs_start": 366.5,
+     "abs_end": 368.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "سَوَآءٗ",
+     "start": 15.84,
+     "end": 20.86,
+     "abs_start": 372.12,
+     "abs_end": 377.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "مَّحۡيَاهُمۡ",
+     "start": 20.86,
+     "end": 22.28,
+     "abs_start": 377.14,
+     "abs_end": 378.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "وَمَمَاتُهُمۡۚ",
+     "start": 22.28,
+     "end": 23.82,
+     "abs_start": 378.56,
+     "abs_end": 380.1,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "سَآءَ",
+     "start": 24.48,
+     "end": 26.68,
+     "abs_start": 380.76,
+     "abs_end": 382.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "مَا",
+     "start": 26.68,
+     "end": 27.12,
+     "abs_start": 382.96,
+     "abs_end": 383.4,
+     "timing": "ctc"
+    },
+    {
+     "i": 17,
+     "word": "يَحۡكُمُونَ",
+     "start": 27.12,
+     "end": 29.52,
+     "abs_start": 383.4,
+     "abs_end": 385.8,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 22,
+   "file": "045_022.mp3",
+   "text": "وَخَلَقَ ٱللَّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ بِٱلۡحَقِّ وَلِتُجۡزَىٰ كُلُّ نَفۡسِۭ بِمَا كَسَبَتۡ وَهُمۡ لَا يُظۡلَمُونَ",
+   "start": 386.92,
+   "end": 408.72,
+   "duration": 21.8,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَخَلَقَ",
+     "start": 0.12,
+     "end": 1.0,
+     "abs_start": 387.04,
+     "abs_end": 387.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱللَّهُ",
+     "start": 1.0,
+     "end": 1.92,
+     "abs_start": 387.92,
+     "abs_end": 388.84,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "start": 1.92,
+     "end": 3.52,
+     "abs_start": 388.84,
+     "abs_end": 390.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "وَٱلۡأَرۡضَ",
+     "start": 3.52,
+     "end": 4.62,
+     "abs_start": 390.44,
+     "abs_end": 391.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "بِٱلۡحَقِّ",
+     "start": 4.62,
+     "end": 5.74,
+     "abs_start": 391.54,
+     "abs_end": 392.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "وَلِتُجۡزَىٰ",
+     "start": 5.74,
+     "end": 7.93,
+     "abs_start": 392.66,
+     "abs_end": 394.85,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "كُلُّ",
+     "start": 9.68,
+     "end": 13.3,
+     "abs_start": 396.6,
+     "abs_end": 400.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "نَفۡسِۭ",
+     "start": 13.3,
+     "end": 14.98,
+     "abs_start": 400.22,
+     "abs_end": 401.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "بِمَا",
+     "start": 14.98,
+     "end": 15.66,
+     "abs_start": 401.9,
+     "abs_end": 402.58,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "كَسَبَتۡ",
+     "start": 15.66,
+     "end": 16.58,
+     "abs_start": 402.58,
+     "abs_end": 403.5,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "وَهُمۡ",
+     "start": 16.58,
+     "end": 17.26,
+     "abs_start": 403.5,
+     "abs_end": 404.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "لَا",
+     "start": 17.26,
+     "end": 17.68,
+     "abs_start": 404.18,
+     "abs_end": 404.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "يُظۡلَمُونَ",
+     "start": 17.68,
+     "end": 20.38,
+     "abs_start": 404.6,
+     "abs_end": 407.3,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 23,
+   "file": "045_023.mp3",
+   "text": "أَفَرَءَيۡتَ مَنِ ٱتَّخَذَ إِلَٰهَهُۥ هَوَىٰهُ وَأَضَلَّهُ ٱللَّهُ عَلَىٰ عِلۡمٖ وَخَتَمَ عَلَىٰ سَمۡعِهِۦ وَقَلۡبِهِۦ وَجَعَلَ عَلَىٰ بَصَرِهِۦ غِشَٰوَةٗ فَمَن يَهۡدِيهِ مِنۢ بَعۡدِ ٱللَّهِۚ أَفَلَا تَذَكَّرُونَ",
+   "start": 408.72,
+   "end": 439.395,
+   "duration": 30.675,
+   "words": [
+    {
+     "i": 1,
+     "word": "أَفَرَءَيۡتَ",
+     "start": 0.12,
+     "end": 1.44,
+     "abs_start": 408.84,
+     "abs_end": 410.16,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "مَنِ",
+     "start": 1.44,
+     "end": 1.82,
+     "abs_start": 410.16,
+     "abs_end": 410.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱتَّخَذَ",
+     "start": 1.82,
+     "end": 2.78,
+     "abs_start": 410.54,
+     "abs_end": 411.5,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "إِلَٰهَهُۥ",
+     "start": 2.78,
+     "end": 4.08,
+     "abs_start": 411.5,
+     "abs_end": 412.8,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "هَوَىٰهُ",
+     "start": 4.08,
+     "end": 6.48,
+     "abs_start": 412.8,
+     "abs_end": 415.2,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "وَأَضَلَّهُ",
+     "start": 7.12,
+     "end": 8.46,
+     "abs_start": 415.84,
+     "abs_end": 417.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱللَّهُ",
+     "start": 8.46,
+     "end": 9.34,
+     "abs_start": 417.18,
+     "abs_end": 418.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "عَلَىٰ",
+     "start": 9.34,
+     "end": 9.94,
+     "abs_start": 418.06,
+     "abs_end": 418.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "عِلۡمٖ",
+     "start": 9.94,
+     "end": 11.08,
+     "abs_start": 418.66,
+     "abs_end": 419.8,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "وَخَتَمَ",
+     "start": 11.08,
+     "end": 11.96,
+     "abs_start": 419.8,
+     "abs_end": 420.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "عَلَىٰ",
+     "start": 11.96,
+     "end": 12.62,
+     "abs_start": 420.68,
+     "abs_end": 421.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "سَمۡعِهِۦ",
+     "start": 12.62,
+     "end": 13.66,
+     "abs_start": 421.34,
+     "abs_end": 422.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "وَقَلۡبِهِۦ",
+     "start": 13.66,
+     "end": 14.65,
+     "abs_start": 422.38,
+     "abs_end": 423.37,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "وَجَعَلَ",
+     "start": 15.5,
+     "end": 16.34,
+     "abs_start": 424.22,
+     "abs_end": 425.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "عَلَىٰ",
+     "start": 16.34,
+     "end": 16.94,
+     "abs_start": 425.06,
+     "abs_end": 425.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "بَصَرِهِۦ",
+     "start": 16.94,
+     "end": 18.02,
+     "abs_start": 425.66,
+     "abs_end": 426.74,
+     "timing": "ctc"
+    },
+    {
+     "i": 17,
+     "word": "غِشَٰوَةٗ",
+     "start": 18.02,
+     "end": 19.96,
+     "abs_start": 426.74,
+     "abs_end": 428.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 18,
+     "word": "فَمَن",
+     "start": 19.96,
+     "end": 21.04,
+     "abs_start": 428.68,
+     "abs_end": 429.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 19,
+     "word": "يَهۡدِيهِ",
+     "start": 21.04,
+     "end": 22.16,
+     "abs_start": 429.76,
+     "abs_end": 430.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 20,
+     "word": "مِنۢ",
+     "start": 22.16,
+     "end": 22.96,
+     "abs_start": 430.88,
+     "abs_end": 431.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 21,
+     "word": "بَعۡدِ",
+     "start": 22.96,
+     "end": 23.62,
+     "abs_start": 431.68,
+     "abs_end": 432.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 22,
+     "word": "ٱللَّهِۚ",
+     "start": 23.62,
+     "end": 25.77,
+     "abs_start": 432.34,
+     "abs_end": 434.49,
+     "timing": "ctc"
+    },
+    {
+     "i": 23,
+     "word": "أَفَلَا",
+     "start": 26.82,
+     "end": 27.76,
+     "abs_start": 435.54,
+     "abs_end": 436.48,
+     "timing": "ctc"
+    },
+    {
+     "i": 24,
+     "word": "تَذَكَّرُونَ",
+     "start": 27.76,
+     "end": 30.37,
+     "abs_start": 436.48,
+     "abs_end": 439.09,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 24,
+   "file": "045_024.mp3",
+   "text": "وَقَالُواْ مَا هِيَ إِلَّا حَيَاتُنَا ٱلدُّنۡيَا نَمُوتُ وَنَحۡيَا وَمَا يُهۡلِكُنَآ إِلَّا ٱلدَّهۡرُۚ وَمَا لَهُم بِذَٰلِكَ مِنۡ عِلۡمٍۖ إِنۡ هُمۡ إِلَّا يَظُنُّونَ",
+   "start": 439.395,
+   "end": 464.18,
+   "duration": 24.785,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَقَالُواْ",
+     "start": 0.325,
+     "end": 1.365,
+     "abs_start": 439.72,
+     "abs_end": 440.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "مَا",
+     "start": 1.365,
+     "end": 1.785,
+     "abs_start": 440.76,
+     "abs_end": 441.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "هِيَ",
+     "start": 1.785,
+     "end": 2.185,
+     "abs_start": 441.18,
+     "abs_end": 441.58,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "إِلَّا",
+     "start": 2.185,
+     "end": 3.165,
+     "abs_start": 441.58,
+     "abs_end": 442.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "حَيَاتُنَا",
+     "start": 3.165,
+     "end": 4.265,
+     "abs_start": 442.56,
+     "abs_end": 443.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ٱلدُّنۡيَا",
+     "start": 4.265,
+     "end": 5.385,
+     "abs_start": 443.66,
+     "abs_end": 444.78,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "نَمُوتُ",
+     "start": 5.385,
+     "end": 6.325,
+     "abs_start": 444.78,
+     "abs_end": 445.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "وَنَحۡيَا",
+     "start": 6.325,
+     "end": 7.485,
+     "abs_start": 445.72,
+     "abs_end": 446.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "وَمَا",
+     "start": 8.365,
+     "end": 8.985,
+     "abs_start": 447.76,
+     "abs_end": 448.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "يُهۡلِكُنَآ",
+     "start": 8.985,
+     "end": 11.805,
+     "abs_start": 448.38,
+     "abs_end": 451.2,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "إِلَّا",
+     "start": 11.805,
+     "end": 12.425,
+     "abs_start": 451.2,
+     "abs_end": 451.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "ٱلدَّهۡرُۚ",
+     "start": 12.425,
+     "end": 13.345,
+     "abs_start": 451.82,
+     "abs_end": 452.74,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "وَمَا",
+     "start": 13.345,
+     "end": 14.005,
+     "abs_start": 452.74,
+     "abs_end": 453.4,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "لَهُم",
+     "start": 14.005,
+     "end": 15.385,
+     "abs_start": 453.4,
+     "abs_end": 454.78,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "بِذَٰلِكَ",
+     "start": 15.385,
+     "end": 16.505,
+     "abs_start": 454.78,
+     "abs_end": 455.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "مِنۡ",
+     "start": 16.505,
+     "end": 16.925,
+     "abs_start": 455.9,
+     "abs_end": 456.32,
+     "timing": "ctc"
+    },
+    {
+     "i": 17,
+     "word": "عِلۡمٍۖ",
+     "start": 16.925,
+     "end": 17.325,
+     "abs_start": 456.32,
+     "abs_end": 456.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 18,
+     "word": "إِنۡ",
+     "start": 18.425,
+     "end": 18.825,
+     "abs_start": 457.82,
+     "abs_end": 458.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 19,
+     "word": "هُمۡ",
+     "start": 18.825,
+     "end": 19.225,
+     "abs_start": 458.22,
+     "abs_end": 458.62,
+     "timing": "ctc"
+    },
+    {
+     "i": 20,
+     "word": "إِلَّا",
+     "start": 19.225,
+     "end": 20.145,
+     "abs_start": 458.62,
+     "abs_end": 459.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 21,
+     "word": "يَظُنُّونَ",
+     "start": 20.145,
+     "end": 23.355,
+     "abs_start": 459.54,
+     "abs_end": 462.75,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 25,
+   "file": "045_025.mp3",
+   "text": "وَإِذَا تُتۡلَىٰ عَلَيۡهِمۡ ءَايَٰتُنَا بَيِّنَٰتٖ مَّا كَانَ حُجَّتَهُمۡ إِلَّآ أَن قَالُواْ ٱئۡتُواْ بِـَٔابَآئِنَآ إِن كُنتُمۡ صَٰدِقِينَ",
+   "start": 464.18,
+   "end": 488.9,
+   "duration": 24.72,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَإِذَا",
+     "start": 0.12,
+     "end": 0.98,
+     "abs_start": 464.3,
+     "abs_end": 465.16,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "تُتۡلَىٰ",
+     "start": 0.98,
+     "end": 1.86,
+     "abs_start": 465.16,
+     "abs_end": 466.04,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "عَلَيۡهِمۡ",
+     "start": 1.86,
+     "end": 2.84,
+     "abs_start": 466.04,
+     "abs_end": 467.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ءَايَٰتُنَا",
+     "start": 2.84,
+     "end": 4.48,
+     "abs_start": 467.02,
+     "abs_end": 468.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "بَيِّنَٰتٖ",
+     "start": 4.48,
+     "end": 6.34,
+     "abs_start": 468.66,
+     "abs_end": 470.52,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "مَّا",
+     "start": 6.34,
+     "end": 6.78,
+     "abs_start": 470.52,
+     "abs_end": 470.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "كَانَ",
+     "start": 6.78,
+     "end": 7.46,
+     "abs_start": 470.96,
+     "abs_end": 471.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "حُجَّتَهُمۡ",
+     "start": 7.46,
+     "end": 8.7,
+     "abs_start": 471.64,
+     "abs_end": 472.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "إِلَّآ",
+     "start": 8.7,
+     "end": 10.0,
+     "abs_start": 472.88,
+     "abs_end": 474.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "أَن",
+     "start": 10.0,
+     "end": 10.84,
+     "abs_start": 474.18,
+     "abs_end": 475.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "قَالُواْ",
+     "start": 10.84,
+     "end": 11.64,
+     "abs_start": 475.02,
+     "abs_end": 475.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "ٱئۡتُواْ",
+     "start": 14.74,
+     "end": 15.94,
+     "abs_start": 478.92,
+     "abs_end": 480.12,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "بِـَٔابَآئِنَآ",
+     "start": 15.94,
+     "end": 19.74,
+     "abs_start": 480.12,
+     "abs_end": 483.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "إِن",
+     "start": 19.74,
+     "end": 20.18,
+     "abs_start": 483.92,
+     "abs_end": 484.36,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "كُنتُمۡ",
+     "start": 20.18,
+     "end": 21.5,
+     "abs_start": 484.36,
+     "abs_end": 485.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "صَٰدِقِينَ",
+     "start": 21.5,
+     "end": 23.87,
+     "abs_start": 485.68,
+     "abs_end": 488.05,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 26,
+   "file": "045_026.mp3",
+   "text": "قُلِ ٱللَّهُ يُحۡيِيكُمۡ ثُمَّ يُمِيتُكُمۡ ثُمَّ يَجۡمَعُكُمۡ إِلَىٰ يَوۡمِ ٱلۡقِيَٰمَةِ لَا رَيۡبَ فِيهِ وَلَٰكِنَّ أَكۡثَرَ ٱلنَّاسِ لَا يَعۡلَمُونَ",
+   "start": 488.9,
+   "end": 511.56,
+   "duration": 22.66,
+   "words": [
+    {
+     "i": 1,
+     "word": "قُلِ",
+     "start": 0.12,
+     "end": 0.34,
+     "abs_start": 489.02,
+     "abs_end": 489.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱللَّهُ",
+     "start": 0.34,
+     "end": 1.42,
+     "abs_start": 489.24,
+     "abs_end": 490.32,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "يُحۡيِيكُمۡ",
+     "start": 1.42,
+     "end": 2.8,
+     "abs_start": 490.32,
+     "abs_end": 491.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ثُمَّ",
+     "start": 2.8,
+     "end": 3.68,
+     "abs_start": 491.7,
+     "abs_end": 492.58,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "يُمِيتُكُمۡ",
+     "start": 3.68,
+     "end": 5.0,
+     "abs_start": 492.58,
+     "abs_end": 493.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ثُمَّ",
+     "start": 5.7,
+     "end": 7.0,
+     "abs_start": 494.6,
+     "abs_end": 495.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "يَجۡمَعُكُمۡ",
+     "start": 7.0,
+     "end": 8.26,
+     "abs_start": 495.9,
+     "abs_end": 497.16,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "إِلَىٰ",
+     "start": 8.26,
+     "end": 9.0,
+     "abs_start": 497.16,
+     "abs_end": 497.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "يَوۡمِ",
+     "start": 9.0,
+     "end": 9.62,
+     "abs_start": 497.9,
+     "abs_end": 498.52,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "ٱلۡقِيَٰمَةِ",
+     "start": 9.62,
+     "end": 10.98,
+     "abs_start": 498.52,
+     "abs_end": 499.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "لَا",
+     "start": 10.98,
+     "end": 11.42,
+     "abs_start": 499.88,
+     "abs_end": 500.32,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "رَيۡبَ",
+     "start": 11.42,
+     "end": 12.1,
+     "abs_start": 500.32,
+     "abs_end": 501.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "فِيهِ",
+     "start": 12.1,
+     "end": 13.4,
+     "abs_start": 501.0,
+     "abs_end": 502.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "وَلَٰكِنَّ",
+     "start": 14.08,
+     "end": 15.6,
+     "abs_start": 502.98,
+     "abs_end": 504.5,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "أَكۡثَرَ",
+     "start": 15.6,
+     "end": 17.48,
+     "abs_start": 504.5,
+     "abs_end": 506.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "ٱلنَّاسِ",
+     "start": 17.48,
+     "end": 18.34,
+     "abs_start": 506.38,
+     "abs_end": 507.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 17,
+     "word": "لَا",
+     "start": 18.34,
+     "end": 18.78,
+     "abs_start": 507.24,
+     "abs_end": 507.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 18,
+     "word": "يَعۡلَمُونَ",
+     "start": 18.78,
+     "end": 21.31,
+     "abs_start": 507.68,
+     "abs_end": 510.21,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 27,
+   "file": "045_027.mp3",
+   "text": "وَلِلَّهِ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَيَوۡمَ تَقُومُ ٱلسَّاعَةُ يَوۡمَئِذٖ يَخۡسَرُ ٱلۡمُبۡطِلُونَ",
+   "start": 511.56,
+   "end": 526.2,
+   "duration": 14.64,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَلِلَّهِ",
+     "start": 0.12,
+     "end": 1.4,
+     "abs_start": 511.68,
+     "abs_end": 512.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "مُلۡكُ",
+     "start": 1.4,
+     "end": 2.04,
+     "abs_start": 512.96,
+     "abs_end": 513.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "start": 2.04,
+     "end": 3.64,
+     "abs_start": 513.6,
+     "abs_end": 515.2,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "وَٱلۡأَرۡضِۚ",
+     "start": 3.64,
+     "end": 4.37,
+     "abs_start": 515.2,
+     "abs_end": 515.93,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "وَيَوۡمَ",
+     "start": 5.24,
+     "end": 6.08,
+     "abs_start": 516.8,
+     "abs_end": 517.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "تَقُومُ",
+     "start": 6.08,
+     "end": 6.88,
+     "abs_start": 517.64,
+     "abs_end": 518.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱلسَّاعَةُ",
+     "start": 6.88,
+     "end": 8.12,
+     "abs_start": 518.44,
+     "abs_end": 519.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "يَوۡمَئِذٖ",
+     "start": 8.12,
+     "end": 10.12,
+     "abs_start": 519.68,
+     "abs_end": 521.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "يَخۡسَرُ",
+     "start": 10.12,
+     "end": 11.0,
+     "abs_start": 521.68,
+     "abs_end": 522.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "ٱلۡمُبۡطِلُونَ",
+     "start": 11.0,
+     "end": 13.64,
+     "abs_start": 522.56,
+     "abs_end": 525.2,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 28,
+   "file": "045_028.mp3",
+   "text": "وَتَرَىٰ كُلَّ أُمَّةٖ جَاثِيَةٗۚ كُلُّ أُمَّةٖ تُدۡعَىٰٓ إِلَىٰ كِتَٰبِهَا ٱلۡيَوۡمَ تُجۡزَوۡنَ مَا كُنتُمۡ تَعۡمَلُونَ",
+   "start": 526.2,
+   "end": 548.8,
+   "duration": 22.6,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَتَرَىٰ",
+     "start": 0.12,
+     "end": 1.1,
+     "abs_start": 526.32,
+     "abs_end": 527.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "كُلَّ",
+     "start": 1.1,
+     "end": 1.8,
+     "abs_start": 527.3,
+     "abs_end": 528.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "أُمَّةٖ",
+     "start": 1.8,
+     "end": 4.34,
+     "abs_start": 528.0,
+     "abs_end": 530.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "جَاثِيَةٗۚ",
+     "start": 4.34,
+     "end": 5.37,
+     "abs_start": 530.54,
+     "abs_end": 531.57,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "كُلُّ",
+     "start": 6.4,
+     "end": 7.06,
+     "abs_start": 532.6,
+     "abs_end": 533.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "أُمَّةٖ",
+     "start": 7.06,
+     "end": 8.86,
+     "abs_start": 533.26,
+     "abs_end": 535.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "تُدۡعَىٰٓ",
+     "start": 8.86,
+     "end": 11.04,
+     "abs_start": 535.06,
+     "abs_end": 537.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "إِلَىٰ",
+     "start": 11.04,
+     "end": 12.14,
+     "abs_start": 537.24,
+     "abs_end": 538.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "كِتَٰبِهَا",
+     "start": 12.14,
+     "end": 13.48,
+     "abs_start": 538.34,
+     "abs_end": 539.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "ٱلۡيَوۡمَ",
+     "start": 14.26,
+     "end": 15.38,
+     "abs_start": 540.46,
+     "abs_end": 541.58,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "تُجۡزَوۡنَ",
+     "start": 15.38,
+     "end": 16.5,
+     "abs_start": 541.58,
+     "abs_end": 542.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "مَا",
+     "start": 16.5,
+     "end": 16.94,
+     "abs_start": 542.7,
+     "abs_end": 543.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "كُنتُمۡ",
+     "start": 16.94,
+     "end": 18.68,
+     "abs_start": 543.14,
+     "abs_end": 544.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "تَعۡمَلُونَ",
+     "start": 18.68,
+     "end": 21.2,
+     "abs_start": 544.88,
+     "abs_end": 547.4,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 29,
+   "file": "045_029.mp3",
+   "text": "هَٰذَا كِتَٰبُنَا يَنطِقُ عَلَيۡكُم بِٱلۡحَقِّۚ إِنَّا كُنَّا نَسۡتَنسِخُ مَا كُنتُمۡ تَعۡمَلُونَ",
+   "start": 548.8,
+   "end": 568.3,
+   "duration": 19.5,
+   "words": [
+    {
+     "i": 1,
+     "word": "هَٰذَا",
+     "start": 0.12,
+     "end": 1.0,
+     "abs_start": 548.92,
+     "abs_end": 549.8,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "كِتَٰبُنَا",
+     "start": 1.0,
+     "end": 2.3,
+     "abs_start": 549.8,
+     "abs_end": 551.1,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "يَنطِقُ",
+     "start": 2.3,
+     "end": 3.64,
+     "abs_start": 551.1,
+     "abs_end": 552.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "عَلَيۡكُم",
+     "start": 3.64,
+     "end": 6.5,
+     "abs_start": 552.44,
+     "abs_end": 555.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "بِٱلۡحَقِّۚ",
+     "start": 6.5,
+     "end": 7.65,
+     "abs_start": 555.3,
+     "abs_end": 556.45,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "إِنَّا",
+     "start": 8.42,
+     "end": 9.74,
+     "abs_start": 557.22,
+     "abs_end": 558.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "كُنَّا",
+     "start": 9.74,
+     "end": 11.02,
+     "abs_start": 558.54,
+     "abs_end": 559.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "نَسۡتَنسِخُ",
+     "start": 11.02,
+     "end": 12.84,
+     "abs_start": 559.82,
+     "abs_end": 561.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "مَا",
+     "start": 12.84,
+     "end": 13.28,
+     "abs_start": 561.64,
+     "abs_end": 562.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "كُنتُمۡ",
+     "start": 13.28,
+     "end": 14.64,
+     "abs_start": 562.08,
+     "abs_end": 563.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "تَعۡمَلُونَ",
+     "start": 14.64,
+     "end": 17.21,
+     "abs_start": 563.44,
+     "abs_end": 566.01,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 30,
+   "file": "045_030.mp3",
+   "text": "فَأَمَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ فَيُدۡخِلُهُمۡ رَبُّهُمۡ فِي رَحۡمَتِهِۦۚ ذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡمُبِينُ",
+   "start": 568.3,
+   "end": 584.24,
+   "duration": 15.94,
+   "words": [
+    {
+     "i": 1,
+     "word": "فَأَمَّا",
+     "start": 0.12,
+     "end": 1.32,
+     "abs_start": 568.42,
+     "abs_end": 569.62,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلَّذِينَ",
+     "start": 1.32,
+     "end": 2.46,
+     "abs_start": 569.62,
+     "abs_end": 570.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ءَامَنُواْ",
+     "start": 2.46,
+     "end": 3.52,
+     "abs_start": 570.76,
+     "abs_end": 571.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "وَعَمِلُواْ",
+     "start": 3.52,
+     "end": 4.34,
+     "abs_start": 571.82,
+     "abs_end": 572.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلصَّـٰلِحَٰتِ",
+     "start": 4.34,
+     "end": 5.92,
+     "abs_start": 572.64,
+     "abs_end": 574.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "فَيُدۡخِلُهُمۡ",
+     "start": 5.92,
+     "end": 7.54,
+     "abs_start": 574.22,
+     "abs_end": 575.84,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "رَبُّهُمۡ",
+     "start": 7.54,
+     "end": 8.7,
+     "abs_start": 575.84,
+     "abs_end": 577.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "فِي",
+     "start": 8.7,
+     "end": 9.14,
+     "abs_start": 577.0,
+     "abs_end": 577.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "رَحۡمَتِهِۦۚ",
+     "start": 9.14,
+     "end": 10.05,
+     "abs_start": 577.44,
+     "abs_end": 578.35,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "ذَٰلِكَ",
+     "start": 10.86,
+     "end": 11.78,
+     "abs_start": 579.16,
+     "abs_end": 580.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "هُوَ",
+     "start": 11.78,
+     "end": 12.2,
+     "abs_start": 580.08,
+     "abs_end": 580.5,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "ٱلۡفَوۡزُ",
+     "start": 12.2,
+     "end": 13.12,
+     "abs_start": 580.5,
+     "abs_end": 581.42,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "ٱلۡمُبِينُ",
+     "start": 13.12,
+     "end": 15.15,
+     "abs_start": 581.42,
+     "abs_end": 583.45,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 31,
+   "file": "045_031.mp3",
+   "text": "وَأَمَّا ٱلَّذِينَ كَفَرُوٓاْ أَفَلَمۡ تَكُنۡ ءَايَٰتِي تُتۡلَىٰ عَلَيۡكُمۡ فَٱسۡتَكۡبَرۡتُمۡ وَكُنتُمۡ قَوۡمٗا مُّجۡرِمِينَ",
+   "start": 584.24,
+   "end": 604.66,
+   "duration": 20.42,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَأَمَّا",
+     "start": 0.12,
+     "end": 1.1,
+     "abs_start": 584.36,
+     "abs_end": 585.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلَّذِينَ",
+     "start": 1.1,
+     "end": 2.24,
+     "abs_start": 585.34,
+     "abs_end": 586.48,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "كَفَرُوٓاْ",
+     "start": 2.24,
+     "end": 3.66,
+     "abs_start": 586.48,
+     "abs_end": 587.9,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "أَفَلَمۡ",
+     "start": 3.66,
+     "end": 4.64,
+     "abs_start": 587.9,
+     "abs_end": 588.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "تَكُنۡ",
+     "start": 4.64,
+     "end": 5.2,
+     "abs_start": 588.88,
+     "abs_end": 589.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ءَايَٰتِي",
+     "start": 5.2,
+     "end": 8.78,
+     "abs_start": 589.44,
+     "abs_end": 593.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "تُتۡلَىٰ",
+     "start": 9.56,
+     "end": 10.44,
+     "abs_start": 593.8,
+     "abs_end": 594.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "عَلَيۡكُمۡ",
+     "start": 10.44,
+     "end": 11.52,
+     "abs_start": 594.68,
+     "abs_end": 595.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "فَٱسۡتَكۡبَرۡتُمۡ",
+     "start": 11.52,
+     "end": 13.36,
+     "abs_start": 595.76,
+     "abs_end": 597.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "وَكُنتُمۡ",
+     "start": 13.36,
+     "end": 15.12,
+     "abs_start": 597.6,
+     "abs_end": 599.36,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "قَوۡمٗا",
+     "start": 15.12,
+     "end": 16.44,
+     "abs_start": 599.36,
+     "abs_end": 600.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "مُّجۡرِمِينَ",
+     "start": 16.44,
+     "end": 18.97,
+     "abs_start": 600.68,
+     "abs_end": 603.21,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 32,
+   "file": "045_032.mp3",
+   "text": "وَإِذَا قِيلَ إِنَّ وَعۡدَ ٱللَّهِ حَقّٞ وَٱلسَّاعَةُ لَا رَيۡبَ فِيهَا قُلۡتُم مَّا نَدۡرِي مَا ٱلسَّاعَةُ إِن نَّظُنُّ إِلَّا ظَنّٗا وَمَا نَحۡنُ بِمُسۡتَيۡقِنِينَ",
+   "start": 604.66,
+   "end": 639.96,
+   "duration": 35.3,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَإِذَا",
+     "start": 0.12,
+     "end": 1.04,
+     "abs_start": 604.78,
+     "abs_end": 605.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "قِيلَ",
+     "start": 1.04,
+     "end": 1.72,
+     "abs_start": 605.7,
+     "abs_end": 606.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "إِنَّ",
+     "start": 1.72,
+     "end": 2.92,
+     "abs_start": 606.38,
+     "abs_end": 607.58,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "وَعۡدَ",
+     "start": 2.92,
+     "end": 3.64,
+     "abs_start": 607.58,
+     "abs_end": 608.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱللَّهِ",
+     "start": 3.64,
+     "end": 4.5,
+     "abs_start": 608.3,
+     "abs_end": 609.16,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "حَقّٞ",
+     "start": 4.5,
+     "end": 6.2,
+     "abs_start": 609.16,
+     "abs_end": 610.86,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "وَٱلسَّاعَةُ",
+     "start": 6.2,
+     "end": 7.58,
+     "abs_start": 610.86,
+     "abs_end": 612.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "لَا",
+     "start": 7.58,
+     "end": 8.18,
+     "abs_start": 612.24,
+     "abs_end": 612.84,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "رَيۡبَ",
+     "start": 8.18,
+     "end": 8.86,
+     "abs_start": 612.84,
+     "abs_end": 613.52,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "فِيهَا",
+     "start": 8.86,
+     "end": 9.84,
+     "abs_start": 613.52,
+     "abs_end": 614.5,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "قُلۡتُم",
+     "start": 10.82,
+     "end": 12.62,
+     "abs_start": 615.48,
+     "abs_end": 617.28,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "مَّا",
+     "start": 12.62,
+     "end": 13.1,
+     "abs_start": 617.28,
+     "abs_end": 617.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "نَدۡرِي",
+     "start": 13.1,
+     "end": 14.0,
+     "abs_start": 617.76,
+     "abs_end": 618.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "مَا",
+     "start": 14.0,
+     "end": 14.18,
+     "abs_start": 618.66,
+     "abs_end": 618.84,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "ٱلسَّاعَةُ",
+     "start": 14.18,
+     "end": 18.74,
+     "abs_start": 618.84,
+     "abs_end": 623.4,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "إِن",
+     "start": 18.74,
+     "end": 20.82,
+     "abs_start": 623.4,
+     "abs_end": 625.48,
+     "timing": "ctc"
+    },
+    {
+     "i": 17,
+     "word": "نَّظُنُّ",
+     "start": 22.62,
+     "end": 23.88,
+     "abs_start": 627.28,
+     "abs_end": 628.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 18,
+     "word": "إِلَّا",
+     "start": 23.88,
+     "end": 24.8,
+     "abs_start": 628.54,
+     "abs_end": 629.46,
+     "timing": "ctc"
+    },
+    {
+     "i": 19,
+     "word": "ظَنّٗا",
+     "start": 24.8,
+     "end": 26.68,
+     "abs_start": 629.46,
+     "abs_end": 631.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 20,
+     "word": "وَمَا",
+     "start": 26.68,
+     "end": 27.4,
+     "abs_start": 631.34,
+     "abs_end": 632.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 21,
+     "word": "نَحۡنُ",
+     "start": 27.4,
+     "end": 28.1,
+     "abs_start": 632.06,
+     "abs_end": 632.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 22,
+     "word": "بِمُسۡتَيۡقِنِينَ",
+     "start": 28.1,
+     "end": 33.41,
+     "abs_start": 632.76,
+     "abs_end": 638.07,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 33,
+   "file": "045_033.mp3",
+   "text": "وَبَدَا لَهُمۡ سَيِّـَٔاتُ مَا عَمِلُواْ وَحَاقَ بِهِم مَّا كَانُواْ بِهِۦ يَسۡتَهۡزِءُونَ",
+   "start": 639.96,
+   "end": 651.44,
+   "duration": 11.48,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَبَدَا",
+     "start": 0.12,
+     "end": 1.02,
+     "abs_start": 640.08,
+     "abs_end": 640.98,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "لَهُمۡ",
+     "start": 1.02,
+     "end": 1.7,
+     "abs_start": 640.98,
+     "abs_end": 641.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "سَيِّـَٔاتُ",
+     "start": 1.7,
+     "end": 3.04,
+     "abs_start": 641.66,
+     "abs_end": 643.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "مَا",
+     "start": 3.04,
+     "end": 3.46,
+     "abs_start": 643.0,
+     "abs_end": 643.42,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "عَمِلُواْ",
+     "start": 3.46,
+     "end": 4.28,
+     "abs_start": 643.42,
+     "abs_end": 644.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "وَحَاقَ",
+     "start": 4.28,
+     "end": 5.24,
+     "abs_start": 644.24,
+     "abs_end": 645.2,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "بِهِم",
+     "start": 5.24,
+     "end": 6.24,
+     "abs_start": 645.2,
+     "abs_end": 646.2,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "مَّا",
+     "start": 6.24,
+     "end": 6.7,
+     "abs_start": 646.2,
+     "abs_end": 646.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "كَانُواْ",
+     "start": 6.7,
+     "end": 7.52,
+     "abs_start": 646.66,
+     "abs_end": 647.48,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "بِهِۦ",
+     "start": 7.52,
+     "end": 8.16,
+     "abs_start": 647.48,
+     "abs_end": 648.12,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "يَسۡتَهۡزِءُونَ",
+     "start": 8.16,
+     "end": 10.73,
+     "abs_start": 648.12,
+     "abs_end": 650.69,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 34,
+   "file": "045_034.mp3",
+   "text": "وَقِيلَ ٱلۡيَوۡمَ نَنسَىٰكُمۡ كَمَا نَسِيتُمۡ لِقَآءَ يَوۡمِكُمۡ هَٰذَا وَمَأۡوَىٰكُمُ ٱلنَّارُ وَمَا لَكُم مِّن نَّـٰصِرِينَ",
+   "start": 651.44,
+   "end": 672.3,
+   "duration": 20.86,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَقِيلَ",
+     "start": 0.12,
+     "end": 0.86,
+     "abs_start": 651.56,
+     "abs_end": 652.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلۡيَوۡمَ",
+     "start": 0.86,
+     "end": 1.9,
+     "abs_start": 652.3,
+     "abs_end": 653.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "نَنسَىٰكُمۡ",
+     "start": 1.9,
+     "end": 4.08,
+     "abs_start": 653.34,
+     "abs_end": 655.52,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "كَمَا",
+     "start": 4.08,
+     "end": 4.74,
+     "abs_start": 655.52,
+     "abs_end": 656.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "نَسِيتُمۡ",
+     "start": 4.74,
+     "end": 5.84,
+     "abs_start": 656.18,
+     "abs_end": 657.28,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "لِقَآءَ",
+     "start": 5.84,
+     "end": 8.56,
+     "abs_start": 657.28,
+     "abs_end": 660.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "يَوۡمِكُمۡ",
+     "start": 8.56,
+     "end": 9.64,
+     "abs_start": 660.0,
+     "abs_end": 661.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "هَٰذَا",
+     "start": 9.64,
+     "end": 10.57,
+     "abs_start": 661.08,
+     "abs_end": 662.01,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "وَمَأۡوَىٰكُمُ",
+     "start": 11.36,
+     "end": 12.72,
+     "abs_start": 662.8,
+     "abs_end": 664.16,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "ٱلنَّارُ",
+     "start": 12.72,
+     "end": 14.26,
+     "abs_start": 664.16,
+     "abs_end": 665.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "وَمَا",
+     "start": 14.26,
+     "end": 14.9,
+     "abs_start": 665.7,
+     "abs_end": 666.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "لَكُم",
+     "start": 14.9,
+     "end": 16.0,
+     "abs_start": 666.34,
+     "abs_end": 667.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "مِّن",
+     "start": 16.0,
+     "end": 16.86,
+     "abs_start": 667.44,
+     "abs_end": 668.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "نَّـٰصِرِينَ",
+     "start": 16.86,
+     "end": 19.23,
+     "abs_start": 668.3,
+     "abs_end": 670.67,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 35,
+   "file": "045_035.mp3",
+   "text": "ذَٰلِكُم بِأَنَّكُمُ ٱتَّخَذۡتُمۡ ءَايَٰتِ ٱللَّهِ هُزُوٗا وَغَرَّتۡكُمُ ٱلۡحَيَوٰةُ ٱلدُّنۡيَاۚ فَٱلۡيَوۡمَ لَا يُخۡرَجُونَ مِنۡهَا وَلَا هُمۡ يُسۡتَعۡتَبُونَ",
+   "start": 672.3,
+   "end": 694.92,
+   "duration": 22.62,
+   "words": [
+    {
+     "i": 1,
+     "word": "ذَٰلِكُم",
+     "start": 0.12,
+     "end": 1.66,
+     "abs_start": 672.42,
+     "abs_end": 673.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "بِأَنَّكُمُ",
+     "start": 1.66,
+     "end": 3.36,
+     "abs_start": 673.96,
+     "abs_end": 675.66,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱتَّخَذۡتُمۡ",
+     "start": 3.36,
+     "end": 4.84,
+     "abs_start": 675.66,
+     "abs_end": 677.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ءَايَٰتِ",
+     "start": 4.84,
+     "end": 5.88,
+     "abs_start": 677.14,
+     "abs_end": 678.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱللَّهِ",
+     "start": 5.88,
+     "end": 6.8,
+     "abs_start": 678.18,
+     "abs_end": 679.1,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "هُزُوٗا",
+     "start": 6.8,
+     "end": 7.79,
+     "abs_start": 679.1,
+     "abs_end": 680.09,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "وَغَرَّتۡكُمُ",
+     "start": 8.62,
+     "end": 10.16,
+     "abs_start": 680.92,
+     "abs_end": 682.46,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلۡحَيَوٰةُ",
+     "start": 10.16,
+     "end": 11.3,
+     "abs_start": 682.46,
+     "abs_end": 683.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "ٱلدُّنۡيَاۚ",
+     "start": 11.3,
+     "end": 12.58,
+     "abs_start": 683.6,
+     "abs_end": 684.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 10,
+     "word": "فَٱلۡيَوۡمَ",
+     "start": 13.34,
+     "end": 14.46,
+     "abs_start": 685.64,
+     "abs_end": 686.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 11,
+     "word": "لَا",
+     "start": 14.46,
+     "end": 14.9,
+     "abs_start": 686.76,
+     "abs_end": 687.2,
+     "timing": "ctc"
+    },
+    {
+     "i": 12,
+     "word": "يُخۡرَجُونَ",
+     "start": 14.9,
+     "end": 16.26,
+     "abs_start": 687.2,
+     "abs_end": 688.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 13,
+     "word": "مِنۡهَا",
+     "start": 16.26,
+     "end": 17.12,
+     "abs_start": 688.56,
+     "abs_end": 689.42,
+     "timing": "ctc"
+    },
+    {
+     "i": 14,
+     "word": "وَلَا",
+     "start": 17.12,
+     "end": 17.8,
+     "abs_start": 689.42,
+     "abs_end": 690.1,
+     "timing": "ctc"
+    },
+    {
+     "i": 15,
+     "word": "هُمۡ",
+     "start": 17.8,
+     "end": 18.26,
+     "abs_start": 690.1,
+     "abs_end": 690.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 16,
+     "word": "يُسۡتَعۡتَبُونَ",
+     "start": 18.26,
+     "end": 21.92,
+     "abs_start": 690.56,
+     "abs_end": 694.22,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 36,
+   "file": "045_036.mp3",
+   "text": "فَلِلَّهِ ٱلۡحَمۡدُ رَبِّ ٱلسَّمَٰوَٰتِ وَرَبِّ ٱلۡأَرۡضِ رَبِّ ٱلۡعَٰلَمِينَ",
+   "start": 694.92,
+   "end": 705.3,
+   "duration": 10.38,
+   "words": [
+    {
+     "i": 1,
+     "word": "فَلِلَّهِ",
+     "start": 0.12,
+     "end": 1.38,
+     "abs_start": 695.04,
+     "abs_end": 696.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلۡحَمۡدُ",
+     "start": 1.38,
+     "end": 2.32,
+     "abs_start": 696.3,
+     "abs_end": 697.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "رَبِّ",
+     "start": 2.32,
+     "end": 2.96,
+     "abs_start": 697.24,
+     "abs_end": 697.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "start": 2.96,
+     "end": 4.6,
+     "abs_start": 697.88,
+     "abs_end": 699.52,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "وَرَبِّ",
+     "start": 4.6,
+     "end": 5.52,
+     "abs_start": 699.52,
+     "abs_end": 700.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "ٱلۡأَرۡضِ",
+     "start": 5.52,
+     "end": 6.4,
+     "abs_start": 700.44,
+     "abs_end": 701.32,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "رَبِّ",
+     "start": 6.4,
+     "end": 7.06,
+     "abs_start": 701.32,
+     "abs_end": 701.98,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلۡعَٰلَمِينَ",
+     "start": 7.06,
+     "end": 9.62,
+     "abs_start": 701.98,
+     "abs_end": 704.54,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 37,
+   "file": "045_037.mp3",
+   "text": "وَلَهُ ٱلۡكِبۡرِيَآءُ فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+   "start": 705.3,
+   "end": 721.18,
+   "duration": 15.88,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَلَهُ",
+     "start": 0.12,
+     "end": 0.8,
+     "abs_start": 705.42,
+     "abs_end": 706.1,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلۡكِبۡرِيَآءُ",
+     "start": 0.8,
+     "end": 4.9,
+     "abs_start": 706.1,
+     "abs_end": 710.2,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "فِي",
+     "start": 4.9,
+     "end": 5.12,
+     "abs_start": 710.2,
+     "abs_end": 710.42,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "start": 5.12,
+     "end": 6.94,
+     "abs_start": 710.42,
+     "abs_end": 712.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "وَٱلۡأَرۡضِۖ",
+     "start": 6.94,
+     "end": 7.81,
+     "abs_start": 712.24,
+     "abs_end": 713.11,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "وَهُوَ",
+     "start": 8.84,
+     "end": 9.62,
+     "abs_start": 714.14,
+     "abs_end": 714.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱلۡعَزِيزُ",
+     "start": 9.62,
+     "end": 11.08,
+     "abs_start": 714.92,
+     "abs_end": 716.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلۡحَكِيمُ",
+     "start": 11.08,
+     "end": 15.88,
+     "abs_start": 716.38,
+     "abs_end": 721.18,
+     "timing": "ctc"
+    }
+   ]
+  }
+ ]
+}

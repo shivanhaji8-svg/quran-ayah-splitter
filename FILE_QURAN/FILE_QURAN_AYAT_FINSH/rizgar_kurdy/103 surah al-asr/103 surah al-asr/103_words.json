@@ -1,0 +1,258 @@
+{
+ "person": "rizgar_kurdy",
+ "surah": 103,
+ "name": "العصر",
+ "source": "103 surah al-asr.mp3",
+ "folder": "103 surah al-asr",
+ "text_source": "quran-full.json",
+ "note": "start/end = چرکە لە دەستپێکی فایلی ئایەتەوە؛ abs_start/abs_end = چرکە لە دەستپێکی فایلی سورەتی تەواوەوە",
+ "verses": [
+  {
+   "verse": 0,
+   "file": "103_000.mp3",
+   "text": "أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيۡطَٰنِ ٱلرَّجِيمِ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+   "start": 0.36,
+   "end": 11.1,
+   "duration": 10.74,
+   "words": [
+    {
+     "i": 1,
+     "word": "أَعُوذُ",
+     "start": 0.12,
+     "end": 1.04,
+     "abs_start": 0.48,
+     "abs_end": 1.4,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "بِٱللَّهِ",
+     "start": 1.04,
+     "end": 2.12,
+     "abs_start": 1.4,
+     "abs_end": 2.48,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِنَ",
+     "start": 2.12,
+     "end": 2.48,
+     "abs_start": 2.48,
+     "abs_end": 2.84,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱلشَّيۡطَٰنِ",
+     "start": 2.48,
+     "end": 3.92,
+     "abs_start": 2.84,
+     "abs_end": 4.28,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلرَّجِيمِ",
+     "start": 3.92,
+     "end": 5.51,
+     "abs_start": 4.28,
+     "abs_end": 5.87,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "بِسۡمِ",
+     "start": 6.1,
+     "end": 6.66,
+     "abs_start": 6.46,
+     "abs_end": 7.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱللَّهِ",
+     "start": 6.66,
+     "end": 7.56,
+     "abs_start": 7.02,
+     "abs_end": 7.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلرَّحۡمَٰنِ",
+     "start": 7.56,
+     "end": 9.02,
+     "abs_start": 7.92,
+     "abs_end": 9.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "ٱلرَّحِيمِ",
+     "start": 9.02,
+     "end": 10.47,
+     "abs_start": 9.38,
+     "abs_end": 10.83,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 1,
+   "file": "103_001.mp3",
+   "text": "وَٱلۡعَصۡرِ",
+   "start": 11.1,
+   "end": 12.57,
+   "duration": 1.47,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَٱلۡعَصۡرِ",
+     "start": 0.34,
+     "end": 1.35,
+     "abs_start": 11.44,
+     "abs_end": 12.45,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 2,
+   "file": "103_002.mp3",
+   "text": "إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ",
+   "start": 12.57,
+   "end": 17.255,
+   "duration": 4.685,
+   "words": [
+    {
+     "i": 1,
+     "word": "إِنَّ",
+     "start": 0.31,
+     "end": 1.37,
+     "abs_start": 12.88,
+     "abs_end": 13.94,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلۡإِنسَٰنَ",
+     "start": 1.37,
+     "end": 3.31,
+     "abs_start": 13.94,
+     "abs_end": 15.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "لَفِي",
+     "start": 3.31,
+     "end": 3.99,
+     "abs_start": 15.88,
+     "abs_end": 16.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "خُسۡرٍ",
+     "start": 3.99,
+     "end": 4.39,
+     "abs_start": 16.56,
+     "abs_end": 16.96,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 3,
+   "file": "103_003.mp3",
+   "text": "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ",
+   "start": 17.255,
+   "end": 28.8,
+   "duration": 11.545,
+   "words": [
+    {
+     "i": 1,
+     "word": "إِلَّا",
+     "start": 0.305,
+     "end": 0.885,
+     "abs_start": 17.56,
+     "abs_end": 18.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلَّذِينَ",
+     "start": 0.885,
+     "end": 2.065,
+     "abs_start": 18.14,
+     "abs_end": 19.32,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ءَامَنُواْ",
+     "start": 2.065,
+     "end": 3.125,
+     "abs_start": 19.32,
+     "abs_end": 20.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "وَعَمِلُواْ",
+     "start": 3.125,
+     "end": 3.985,
+     "abs_start": 20.38,
+     "abs_end": 21.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلصَّـٰلِحَٰتِ",
+     "start": 3.985,
+     "end": 5.885,
+     "abs_start": 21.24,
+     "abs_end": 23.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "وَتَوَاصَوۡاْ",
+     "start": 6.525,
+     "end": 7.885,
+     "abs_start": 23.78,
+     "abs_end": 25.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "بِٱلۡحَقِّ",
+     "start": 7.885,
+     "end": 9.005,
+     "abs_start": 25.14,
+     "abs_end": 26.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "وَتَوَاصَوۡاْ",
+     "start": 9.005,
+     "end": 10.345,
+     "abs_start": 26.26,
+     "abs_end": 27.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "بِٱلصَّبۡرِ",
+     "start": 10.345,
+     "end": 11.165,
+     "abs_start": 27.6,
+     "abs_end": 28.42,
+     "timing": "ctc"
+    }
+   ]
+  }
+ ]
+}

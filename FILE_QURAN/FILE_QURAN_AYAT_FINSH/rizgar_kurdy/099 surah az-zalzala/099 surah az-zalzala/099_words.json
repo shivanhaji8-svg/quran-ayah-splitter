@@ -1,0 +1,442 @@
+{
+ "person": "rizgar_kurdy",
+ "surah": 99,
+ "name": "الزلزلة",
+ "source": "099 surah az-zalzala.mp3",
+ "folder": "099 surah az-zalzala",
+ "text_source": "quran-full.json",
+ "note": "start/end = چرکە لە دەستپێکی فایلی ئایەتەوە؛ abs_start/abs_end = چرکە لە دەستپێکی فایلی سورەتی تەواوەوە",
+ "verses": [
+  {
+   "verse": 0,
+   "file": "099_000.mp3",
+   "text": "أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيۡطَٰنِ ٱلرَّجِيمِ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+   "start": 0.5,
+   "end": 11.16,
+   "duration": 10.66,
+   "words": [
+    {
+     "i": 1,
+     "word": "أَعُوذُ",
+     "start": 0.12,
+     "end": 1.04,
+     "abs_start": 0.62,
+     "abs_end": 1.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "بِٱللَّهِ",
+     "start": 1.04,
+     "end": 2.14,
+     "abs_start": 1.54,
+     "abs_end": 2.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِنَ",
+     "start": 2.14,
+     "end": 2.56,
+     "abs_start": 2.64,
+     "abs_end": 3.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱلشَّيۡطَٰنِ",
+     "start": 2.56,
+     "end": 3.88,
+     "abs_start": 3.06,
+     "abs_end": 4.38,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلرَّجِيمِ",
+     "start": 3.88,
+     "end": 5.49,
+     "abs_start": 4.38,
+     "abs_end": 5.99,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "بِسۡمِ",
+     "start": 6.08,
+     "end": 6.62,
+     "abs_start": 6.58,
+     "abs_end": 7.12,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱللَّهِ",
+     "start": 6.62,
+     "end": 7.52,
+     "abs_start": 7.12,
+     "abs_end": 8.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلرَّحۡمَٰنِ",
+     "start": 7.52,
+     "end": 8.82,
+     "abs_start": 8.02,
+     "abs_end": 9.32,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "ٱلرَّحِيمِ",
+     "start": 8.82,
+     "end": 10.31,
+     "abs_start": 9.32,
+     "abs_end": 10.81,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 1,
+   "file": "099_001.mp3",
+   "text": "إِذَا زُلۡزِلَتِ ٱلۡأَرۡضُ زِلۡزَالَهَا",
+   "start": 11.16,
+   "end": 16.175,
+   "duration": 5.015,
+   "words": [
+    {
+     "i": 1,
+     "word": "إِذَا",
+     "start": 0.38,
+     "end": 1.06,
+     "abs_start": 11.54,
+     "abs_end": 12.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "زُلۡزِلَتِ",
+     "start": 1.06,
+     "end": 2.18,
+     "abs_start": 12.22,
+     "abs_end": 13.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱلۡأَرۡضُ",
+     "start": 2.18,
+     "end": 3.08,
+     "abs_start": 13.34,
+     "abs_end": 14.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "زِلۡزَالَهَا",
+     "start": 3.08,
+     "end": 4.77,
+     "abs_start": 14.24,
+     "abs_end": 15.93,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 2,
+   "file": "099_002.mp3",
+   "text": "وَأَخۡرَجَتِ ٱلۡأَرۡضُ أَثۡقَالَهَا",
+   "start": 16.175,
+   "end": 20.675,
+   "duration": 4.5,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَأَخۡرَجَتِ",
+     "start": 0.305,
+     "end": 1.705,
+     "abs_start": 16.48,
+     "abs_end": 17.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلۡأَرۡضُ",
+     "start": 1.705,
+     "end": 2.545,
+     "abs_start": 17.88,
+     "abs_end": 18.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "أَثۡقَالَهَا",
+     "start": 2.545,
+     "end": 4.245,
+     "abs_start": 18.72,
+     "abs_end": 20.42,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 3,
+   "file": "099_003.mp3",
+   "text": "وَقَالَ ٱلۡإِنسَٰنُ مَا لَهَا",
+   "start": 20.675,
+   "end": 25.225,
+   "duration": 4.55,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَقَالَ",
+     "start": 0.285,
+     "end": 1.065,
+     "abs_start": 20.96,
+     "abs_end": 21.74,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "ٱلۡإِنسَٰنُ",
+     "start": 1.065,
+     "end": 3.125,
+     "abs_start": 21.74,
+     "abs_end": 23.8,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مَا",
+     "start": 3.125,
+     "end": 3.545,
+     "abs_start": 23.8,
+     "abs_end": 24.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "لَهَا",
+     "start": 3.545,
+     "end": 4.345,
+     "abs_start": 24.22,
+     "abs_end": 25.02,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 4,
+   "file": "099_004.mp3",
+   "text": "يَوۡمَئِذٖ تُحَدِّثُ أَخۡبَارَهَا",
+   "start": 25.225,
+   "end": 30.24,
+   "duration": 5.015,
+   "words": [
+    {
+     "i": 1,
+     "word": "يَوۡمَئِذٖ",
+     "start": 0.275,
+     "end": 1.955,
+     "abs_start": 25.5,
+     "abs_end": 27.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "تُحَدِّثُ",
+     "start": 1.955,
+     "end": 3.015,
+     "abs_start": 27.18,
+     "abs_end": 28.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "أَخۡبَارَهَا",
+     "start": 3.015,
+     "end": 4.805,
+     "abs_start": 28.24,
+     "abs_end": 30.03,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 5,
+   "file": "099_005.mp3",
+   "text": "بِأَنَّ رَبَّكَ أَوۡحَىٰ لَهَا",
+   "start": 30.24,
+   "end": 34.505,
+   "duration": 4.265,
+   "words": [
+    {
+     "i": 1,
+     "word": "بِأَنَّ",
+     "start": 0.28,
+     "end": 1.46,
+     "abs_start": 30.52,
+     "abs_end": 31.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "رَبَّكَ",
+     "start": 1.46,
+     "end": 2.44,
+     "abs_start": 31.7,
+     "abs_end": 32.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "أَوۡحَىٰ",
+     "start": 2.44,
+     "end": 3.32,
+     "abs_start": 32.68,
+     "abs_end": 33.56,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "لَهَا",
+     "start": 3.32,
+     "end": 4.265,
+     "abs_start": 33.56,
+     "abs_end": 34.505,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 6,
+   "file": "099_006.mp3",
+   "text": "يَوۡمَئِذٖ يَصۡدُرُ ٱلنَّاسُ أَشۡتَاتٗا لِّيُرَوۡاْ أَعۡمَٰلَهُمۡ",
+   "start": 34.505,
+   "end": 43.94,
+   "duration": 9.435,
+   "words": [
+    {
+     "i": 1,
+     "word": "يَوۡمَئِذٖ",
+     "start": 0.295,
+     "end": 2.095,
+     "abs_start": 34.8,
+     "abs_end": 36.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "يَصۡدُرُ",
+     "start": 2.095,
+     "end": 3.035,
+     "abs_start": 36.6,
+     "abs_end": 37.54,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱلنَّاسُ",
+     "start": 3.035,
+     "end": 4.355,
+     "abs_start": 37.54,
+     "abs_end": 38.86,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "أَشۡتَاتٗا",
+     "start": 4.355,
+     "end": 5.755,
+     "abs_start": 38.86,
+     "abs_end": 40.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "لِّيُرَوۡاْ",
+     "start": 5.755,
+     "end": 6.655,
+     "abs_start": 40.26,
+     "abs_end": 41.16,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "أَعۡمَٰلَهُمۡ",
+     "start": 6.655,
+     "end": 8.345,
+     "abs_start": 41.16,
+     "abs_end": 42.85,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 7,
+   "file": "099_007.mp3",
+   "text": "فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ",
+   "start": 43.94,
+   "end": 50.63,
+   "duration": 6.69,
+   "words": [
+    {
+     "i": 1,
+     "word": "فَمَن",
+     "start": 0.12,
+     "end": 1.1,
+     "abs_start": 44.06,
+     "abs_end": 45.04,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "يَعۡمَلۡ",
+     "start": 1.1,
+     "end": 2.02,
+     "abs_start": 45.04,
+     "abs_end": 45.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِثۡقَالَ",
+     "start": 2.02,
+     "end": 3.14,
+     "abs_start": 45.96,
+     "abs_end": 47.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ذَرَّةٍ",
+     "start": 3.14,
+     "end": 4.26,
+     "abs_start": 47.08,
+     "abs_end": 48.2,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "خَيۡرٗا",
+     "start": 4.26,
+     "end": 4.94,
+     "abs_start": 48.2,
+     "abs_end": 48.88,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "يَرَهُۥ",
+     "start": 4.94,
+     "end": 6.41,
+     "abs_start": 48.88,
+     "abs_end": 50.35,
+     "timing": "ctc"
+    }
+   ]
+  }
+ ]
+}

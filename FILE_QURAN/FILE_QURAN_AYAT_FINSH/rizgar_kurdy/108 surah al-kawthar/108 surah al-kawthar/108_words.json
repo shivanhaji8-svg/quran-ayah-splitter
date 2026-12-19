@@ -1,0 +1,222 @@
+{
+ "person": "rizgar_kurdy",
+ "surah": 108,
+ "name": "الكوثر",
+ "source": "108 surah al-kawthar.mp3",
+ "folder": "108 surah al-kawthar",
+ "text_source": "quran-full.json",
+ "note": "start/end = چرکە لە دەستپێکی فایلی ئایەتەوە؛ abs_start/abs_end = چرکە لە دەستپێکی فایلی سورەتی تەواوەوە",
+ "verses": [
+  {
+   "verse": 0,
+   "file": "108_000.mp3",
+   "text": "أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيۡطَٰنِ ٱلرَّجِيمِ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+   "start": 0.14,
+   "end": 11.205,
+   "duration": 11.065,
+   "words": [
+    {
+     "i": 1,
+     "word": "أَعُوذُ",
+     "start": 0.12,
+     "end": 1.0,
+     "abs_start": 0.26,
+     "abs_end": 1.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "بِٱللَّهِ",
+     "start": 1.0,
+     "end": 2.08,
+     "abs_start": 1.14,
+     "abs_end": 2.22,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِنَ",
+     "start": 2.08,
+     "end": 2.46,
+     "abs_start": 2.22,
+     "abs_end": 2.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱلشَّيۡطَٰنِ",
+     "start": 2.46,
+     "end": 3.86,
+     "abs_start": 2.6,
+     "abs_end": 4.0,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلرَّجِيمِ",
+     "start": 3.86,
+     "end": 5.8,
+     "abs_start": 4.0,
+     "abs_end": 5.94,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "بِسۡمِ",
+     "start": 6.34,
+     "end": 6.88,
+     "abs_start": 6.48,
+     "abs_end": 7.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱللَّهِ",
+     "start": 6.88,
+     "end": 7.64,
+     "abs_start": 7.02,
+     "abs_end": 7.78,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلرَّحۡمَٰنِ",
+     "start": 7.64,
+     "end": 9.16,
+     "abs_start": 7.78,
+     "abs_end": 9.3,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "ٱلرَّحِيمِ",
+     "start": 9.16,
+     "end": 10.83,
+     "abs_start": 9.3,
+     "abs_end": 10.97,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 1,
+   "file": "108_001.mp3",
+   "text": "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ",
+   "start": 11.205,
+   "end": 16.205,
+   "duration": 5.0,
+   "words": [
+    {
+     "i": 1,
+     "word": "إِنَّآ",
+     "start": 0.175,
+     "end": 2.035,
+     "abs_start": 11.38,
+     "abs_end": 13.24,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "أَعۡطَيۡنَٰكَ",
+     "start": 2.035,
+     "end": 3.535,
+     "abs_start": 13.24,
+     "abs_end": 14.74,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "ٱلۡكَوۡثَرَ",
+     "start": 3.535,
+     "end": 4.815,
+     "abs_start": 14.74,
+     "abs_end": 16.02,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 2,
+   "file": "108_002.mp3",
+   "text": "فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ",
+   "start": 16.205,
+   "end": 19.615,
+   "duration": 3.41,
+   "words": [
+    {
+     "i": 1,
+     "word": "فَصَلِّ",
+     "start": 0.315,
+     "end": 1.255,
+     "abs_start": 16.52,
+     "abs_end": 17.46,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "لِرَبِّكَ",
+     "start": 1.255,
+     "end": 2.395,
+     "abs_start": 17.46,
+     "abs_end": 18.6,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "وَٱنۡحَرۡ",
+     "start": 2.395,
+     "end": 3.245,
+     "abs_start": 18.6,
+     "abs_end": 19.45,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 3,
+   "file": "108_003.mp3",
+   "text": "إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ",
+   "start": 19.615,
+   "end": 24.235,
+   "duration": 4.62,
+   "words": [
+    {
+     "i": 1,
+     "word": "إِنَّ",
+     "start": 0.265,
+     "end": 1.465,
+     "abs_start": 19.88,
+     "abs_end": 21.08,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "شَانِئَكَ",
+     "start": 1.465,
+     "end": 2.645,
+     "abs_start": 21.08,
+     "abs_end": 22.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "هُوَ",
+     "start": 2.645,
+     "end": 3.065,
+     "abs_start": 22.26,
+     "abs_end": 22.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱلۡأَبۡتَرُ",
+     "start": 3.065,
+     "end": 4.385,
+     "abs_start": 22.68,
+     "abs_end": 24.0,
+     "timing": "ctc"
+    }
+   ]
+  }
+ ]
+}

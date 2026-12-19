@@ -1,0 +1,359 @@
+{
+ "person": "rizgar_kurdy",
+ "surah": 105,
+ "name": "الفيل",
+ "source": "105 surah al-fil.mp3",
+ "folder": "105 surah al-fil",
+ "text_source": "quran-full.json",
+ "note": "start/end = چرکە لە دەستپێکی فایلی ئایەتەوە؛ abs_start/abs_end = چرکە لە دەستپێکی فایلی سورەتی تەواوەوە",
+ "verses": [
+  {
+   "verse": 0,
+   "file": "105_000.mp3",
+   "text": "أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيۡطَٰنِ ٱلرَّجِيمِ بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+   "start": 0.32,
+   "end": 12.045,
+   "duration": 11.725,
+   "words": [
+    {
+     "i": 1,
+     "word": "أَعُوذُ",
+     "start": 0.12,
+     "end": 1.02,
+     "abs_start": 0.44,
+     "abs_end": 1.34,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "بِٱللَّهِ",
+     "start": 1.02,
+     "end": 2.08,
+     "abs_start": 1.34,
+     "abs_end": 2.4,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِنَ",
+     "start": 2.08,
+     "end": 2.48,
+     "abs_start": 2.4,
+     "abs_end": 2.8,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "ٱلشَّيۡطَٰنِ",
+     "start": 2.48,
+     "end": 3.82,
+     "abs_start": 2.8,
+     "abs_end": 4.14,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "ٱلرَّجِيمِ",
+     "start": 3.82,
+     "end": 6.32,
+     "abs_start": 4.14,
+     "abs_end": 6.64,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "بِسۡمِ",
+     "start": 6.86,
+     "end": 7.44,
+     "abs_start": 7.18,
+     "abs_end": 7.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱللَّهِ",
+     "start": 7.44,
+     "end": 8.38,
+     "abs_start": 7.76,
+     "abs_end": 8.7,
+     "timing": "ctc"
+    },
+    {
+     "i": 8,
+     "word": "ٱلرَّحۡمَٰنِ",
+     "start": 8.38,
+     "end": 9.7,
+     "abs_start": 8.7,
+     "abs_end": 10.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 9,
+     "word": "ٱلرَّحِيمِ",
+     "start": 9.7,
+     "end": 11.54,
+     "abs_start": 10.02,
+     "abs_end": 11.86,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 1,
+   "file": "105_001.mp3",
+   "text": "أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِأَصۡحَٰبِ ٱلۡفِيلِ",
+   "start": 12.045,
+   "end": 18.915,
+   "duration": 6.87,
+   "words": [
+    {
+     "i": 1,
+     "word": "أَلَمۡ",
+     "start": 0.335,
+     "end": 0.975,
+     "abs_start": 12.38,
+     "abs_end": 13.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "تَرَ",
+     "start": 0.975,
+     "end": 1.415,
+     "abs_start": 13.02,
+     "abs_end": 13.46,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "كَيۡفَ",
+     "start": 1.415,
+     "end": 2.115,
+     "abs_start": 13.46,
+     "abs_end": 14.16,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "فَعَلَ",
+     "start": 2.115,
+     "end": 2.775,
+     "abs_start": 14.16,
+     "abs_end": 14.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "رَبُّكَ",
+     "start": 2.775,
+     "end": 3.675,
+     "abs_start": 14.82,
+     "abs_end": 15.72,
+     "timing": "ctc"
+    },
+    {
+     "i": 6,
+     "word": "بِأَصۡحَٰبِ",
+     "start": 3.675,
+     "end": 5.215,
+     "abs_start": 15.72,
+     "abs_end": 17.26,
+     "timing": "ctc"
+    },
+    {
+     "i": 7,
+     "word": "ٱلۡفِيلِ",
+     "start": 5.215,
+     "end": 6.635,
+     "abs_start": 17.26,
+     "abs_end": 18.68,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 2,
+   "file": "105_002.mp3",
+   "text": "أَلَمۡ يَجۡعَلۡ كَيۡدَهُمۡ فِي تَضۡلِيلٖ",
+   "start": 18.915,
+   "end": 24.605,
+   "duration": 5.69,
+   "words": [
+    {
+     "i": 1,
+     "word": "أَلَمۡ",
+     "start": 0.245,
+     "end": 0.905,
+     "abs_start": 19.16,
+     "abs_end": 19.82,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "يَجۡعَلۡ",
+     "start": 0.905,
+     "end": 1.765,
+     "abs_start": 19.82,
+     "abs_end": 20.68,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "كَيۡدَهُمۡ",
+     "start": 1.765,
+     "end": 2.845,
+     "abs_start": 20.68,
+     "abs_end": 21.76,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "فِي",
+     "start": 2.845,
+     "end": 3.285,
+     "abs_start": 21.76,
+     "abs_end": 22.2,
+     "timing": "ctc"
+    },
+    {
+     "i": 5,
+     "word": "تَضۡلِيلٖ",
+     "start": 3.285,
+     "end": 5.485,
+     "abs_start": 22.2,
+     "abs_end": 24.4,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 3,
+   "file": "105_003.mp3",
+   "text": "وَأَرۡسَلَ عَلَيۡهِمۡ طَيۡرًا أَبَابِيلَ",
+   "start": 24.605,
+   "end": 30.34,
+   "duration": 5.735,
+   "words": [
+    {
+     "i": 1,
+     "word": "وَأَرۡسَلَ",
+     "start": 0.235,
+     "end": 1.355,
+     "abs_start": 24.84,
+     "abs_end": 25.96,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "عَلَيۡهِمۡ",
+     "start": 1.355,
+     "end": 2.415,
+     "abs_start": 25.96,
+     "abs_end": 27.02,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "طَيۡرًا",
+     "start": 2.415,
+     "end": 3.175,
+     "abs_start": 27.02,
+     "abs_end": 27.78,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "أَبَابِيلَ",
+     "start": 3.175,
+     "end": 5.505,
+     "abs_start": 27.78,
+     "abs_end": 30.11,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 4,
+   "file": "105_004.mp3",
+   "text": "تَرۡمِيهِم بِحِجَارَةٖ مِّن سِجِّيلٖ",
+   "start": 30.34,
+   "end": 36.94,
+   "duration": 6.6,
+   "words": [
+    {
+     "i": 1,
+     "word": "تَرۡمِيهِم",
+     "start": 0.22,
+     "end": 1.84,
+     "abs_start": 30.56,
+     "abs_end": 32.18,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "بِحِجَارَةٖ",
+     "start": 1.84,
+     "end": 3.72,
+     "abs_start": 32.18,
+     "abs_end": 34.06,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مِّن",
+     "start": 3.72,
+     "end": 4.58,
+     "abs_start": 34.06,
+     "abs_end": 34.92,
+     "timing": "ctc"
+    },
+    {
+     "i": 4,
+     "word": "سِجِّيلٖ",
+     "start": 4.58,
+     "end": 6.6,
+     "abs_start": 34.92,
+     "abs_end": 36.94,
+     "timing": "ctc"
+    }
+   ]
+  },
+  {
+   "verse": 5,
+   "file": "105_005.mp3",
+   "text": "فَجَعَلَهُمۡ كَعَصۡفٖ مَّأۡكُولِۭ",
+   "start": 36.94,
+   "end": 43.365,
+   "duration": 6.425,
+   "words": [
+    {
+     "i": 1,
+     "word": "فَجَعَلَهُمۡ",
+     "start": 0.22,
+     "end": 1.5,
+     "abs_start": 37.16,
+     "abs_end": 38.44,
+     "timing": "ctc"
+    },
+    {
+     "i": 2,
+     "word": "كَعَصۡفٖ",
+     "start": 1.5,
+     "end": 3.58,
+     "abs_start": 38.44,
+     "abs_end": 40.52,
+     "timing": "ctc"
+    },
+    {
+     "i": 3,
+     "word": "مَّأۡكُولِۭ",
+     "start": 3.58,
+     "end": 6.425,
+     "abs_start": 40.52,
+     "abs_end": 43.365,
+     "timing": "ctc"
+    }
+   ]
+  }
+ ]
+}

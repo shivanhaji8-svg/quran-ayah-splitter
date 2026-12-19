@@ -1,0 +1,33 @@
+# audio / video: too big for GitHub
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.mp4
+*.mkv
+*.webm
+FILE_QURAN/FLIE_QURAN_SURAH_NO_CUT/
+FILE_QURAN/FILE_QURAN_SURAH_NO_CUT/
+
+# generated / temporary
+_cache/
+CHECK/
+FILE_DATA_ERROR/
+**/ERROR/
+__pycache__/
+*.pyc
+*.npy
+fix_words_log.txt
+_CRASHES.txt
+TREE*.txt
+tree*.txt
+data*.txt
+rename_log.txt
+
+# editor / system / secrets
+.vscode/
+.idea/
+Thumbs.db
+.env
